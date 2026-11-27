@@ -1,0 +1,2 @@
+2994ee303dab8a5ae37c82014e73e0fa578cb886e2ca537407a9e68feaa85c2e  inventory/Inventory_System_Template.xlsx
+10b45c03507db8d016ccf39a45a0f9c07d0135f7fb0d2004253e83c4ab4b045c  inventory/Inventory_System_Example.xlsx
