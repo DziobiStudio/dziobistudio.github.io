@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:40:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:40:10 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/de/</link>
@@ -21,7 +21,7 @@
       <guid isPermaLink="false">dziobistudio-pin-02-niemiecki-90-dni</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>Praktyczny zeszyt ćwiczeń od A1/A2 do podstaw B1: rozmowy u lekarza, w urzędzie, w pracy i przez telefon, klucz odpowiedzi, nagrania pod kodami QR (wersja próbna głosów) oraz 122 darmowe fiszki PDF.</description>
-      <enclosure url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni.jpg" length="151773" type="image/jpeg"/>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni.jpg" length="160551" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
@@ -68,6 +68,15 @@
       <description>Darmowy plik do druku z 122 słowami potrzebnymi na co dzień w Niemczech. Wymowa zapisana po polsku, bez rejestracji.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_01_fiszki_niemiecki_pdf_v2.jpg" length="155340" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_01_fiszki_niemiecki_pdf_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Zeszyt do nauki niemieckiego: 90 dni, 20 minut dziennie, zasady wyjaśnione po polsku</title>
+      <link>https://dziobistudio.github.io/ksiazki/niemiecki-90-dni/</link>
+      <guid isPermaLink="false">dziobistudio-pin-02-niemiecki-90-dni-v2</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Każdy dzień to jedna zasada wyjaśniona po polsku, ćwiczenia, rozmowa przez telefon i powtórka. 230 stron, klucz odpowiedzi.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni_v2.jpg" length="154113" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
