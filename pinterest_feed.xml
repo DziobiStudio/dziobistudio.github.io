@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:09 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-fiszki/</link>
@@ -77,6 +77,15 @@
       <description>Każdy dzień to jedna zasada wyjaśniona po polsku, ćwiczenia, rozmowa przez telefon i powtórka. 230 stron, klucz odpowiedzi.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni_v2.jpg" length="161026" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Bedtime story for preschoolers about a cat who cannot hide and why that is a good thing</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-tosia/</link>
+      <guid isPermaLink="false">dziobistudio-pin-03-tosia-v2</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Tosia is a fluffy tuxedo cat with a white stripe on her forehead. When a baby rabbit gets lost, her stripe helps him find the way home.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_03_tosia_bedtime_book_v2.jpg" length="239680" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_03_tosia_bedtime_book_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
