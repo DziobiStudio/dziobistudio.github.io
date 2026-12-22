@@ -51,55 +51,140 @@ p{margin:0 0 1em;text-wrap:pretty}
 .dorosli h1,.dorosli h2,.dorosli h3{font-family:var(--nagl);font-weight:800;letter-spacing:-.02em;line-height:1.12}
 h2{font-size:clamp(1.75rem,5vw,2.7rem)}
 
-/* scena do zabawy */
-.dolina{background:linear-gradient(90deg,#70b4de,#74b8e1 50%,#85c4e4)}
-.dolina .haslo{padding-top:clamp(14px,2.4vw,26px);padding-bottom:clamp(16px,2.2vw,24px)}
-.dolina h1{font-size:min(8.3vw,4.7rem)}
-.dolina .haslo p{font-size:clamp(1.06rem,2vw,1.28rem);line-height:1.45;max-width:33em;margin:10px 0 0}
-.scena{overflow:hidden;position:relative}
-.obraz{position:relative;aspect-ratio:1344/756;width:100%}
-.obraz>img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none;-webkit-mask-image:linear-gradient(#0000,#000 4%);mask-image:linear-gradient(#0000,#000 4%)}
+/* otwarta książka do zabawy, 1:1 ze stroną w druku. Jednostka: 1 cqw = 51 px druku (rozkładówka po cięciu ma 5100 x 3300 px) */
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-bold.woff2) format("woff2")}
+.ksiega{--zapas:232px;--drew:url(/assets/obrazy/p-drewno.png) 0 0/8px 100% repeat-x #c48a56;padding:0 0 clamp(18px,2.4vw,32px);overflow-x:clip}
+.ksiega.niebo{--zapas:262px;background:linear-gradient(90deg,#70b4de,#74b8e1 50%,#85c4e4)}
+.haslo{padding-top:clamp(6px,1vw,12px)}
+.haslo h1{font-size:min(8.3vw,3.4rem)}
+.polecenie{padding-top:6px;padding-bottom:44px}
+.polecenie p{margin:0;font-size:1.08rem;line-height:1.45;max-width:56em}
+.polecenie .koniec,.polecenie .zaznaczone{font-weight:700}
+.ks-srodek{width:calc(100% - 40px);max-width:min(1120px,max(760px,calc((100vh - var(--zapas))*1.5455)));margin-inline:auto}
+.ks{position:relative;display:grid;perspective:2600px;border-radius:5px;box-shadow:0 1px 0 #e9dcc3,0 3px 0 #fff,0 4px 0 #e0cfae,0 26px 34px -22px rgba(60,35,15,.6)}
+.rozk{grid-area:1/1;position:relative;container-type:inline-size;aspect-ratio:5100/3300;background:#fdf5e4;border-radius:4px;color:#4e2e16;font:700 14px/1.2 "Inter",var(--tekst);outline:0}
+.kadr{position:absolute;left:2.353%;top:3.485%;width:95.294%;height:82.818%}
+.scena{height:100%;overflow:hidden;border-radius:1.18cqw}
+.obraz{position:relative;width:100%;height:100%;cursor:pointer}
+.obraz>img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.kadr::after{content:"";position:absolute;inset:0;border:max(1.5px,.157cqw) solid #9c6636;border-radius:1.18cqw;pointer-events:none}
+.metka{position:absolute;left:.823%;top:1.464%;height:7.17%;margin:0;padding:.392cqw;border-radius:.863cqw;background:var(--drew);box-shadow:inset 0 0 0 max(1px,.1cqw) #8a582e;font-size:1.569cqw;line-height:1;color:#543218;pointer-events:none}
+.metka span{position:relative;display:grid;place-items:center;height:100%;padding:0 1.765cqw;background:#fff5e0;border-radius:.588cqw;white-space:nowrap}
+.pasek{position:absolute;left:2.353%;top:87.394%;width:95.294%;height:9.091%;margin:0;padding:0;list-style:none;border-radius:.98cqw;background:var(--drew);box-shadow:inset 0 0 0 max(1px,.1cqw) #8a582e}
+.pasek li{position:absolute;left:var(--l);width:var(--w);top:8%;height:84%;background:#fffbf0;border-radius:.784cqw}
+.metka span::before,.pasek li::before{content:"";position:absolute;inset:.157cqw;border:1px dashed rgba(182,134,86,.55);border-radius:.6cqw;pointer-events:none}
+.metka span,.pasek li{box-shadow:inset 0 0 0 max(1px,.06cqw) #d4ae7c}
+.pasek .rys{position:absolute;left:var(--rl);top:50%;width:var(--rw);height:var(--rh);transform:translateY(-50%)}
+.pasek .rys img{display:block;width:100%;height:100%;object-fit:contain}
+.pasek .nr{position:absolute;left:var(--kl);top:50%;width:var(--kd);height:var(--kd);transform:translateY(-50%);display:grid;place-items:center;border-radius:50%;background:#ea8826;box-shadow:inset 0 0 0 max(1px,.08cqw) rgba(90,40,0,.16),0 .08cqw 0 rgba(60,40,20,.3);color:#fff;font-size:var(--kf);line-height:1}
+.pasek .nr.dino{background:#daae2a}
+.pasek .bonus{position:absolute;left:var(--bl);top:var(--bt);width:var(--bw);height:var(--bh);display:grid;place-items:center;border-radius:.353cqw;background:#eec272;box-shadow:inset 0 0 0 max(1px,.08cqw) #ba863a;color:#683a12;font-size:var(--bf);line-height:1}
+.pasek .nazwa{position:absolute;left:var(--nl);top:50%;transform:translateY(-50%);font-size:max(11px,var(--nf));line-height:1;white-space:nowrap}
+.pasek li[data-grupa=tosia] .nazwa{top:calc(50% + .32cqw)}
+.pasek small,.wynik{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
+.ptaszek{position:absolute;overflow:visible;pointer-events:none}
+.ptaszek path,.cel path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.4;stroke-dashoffset:0}
+.bialy{stroke:#fff;stroke-width:11px;opacity:.9}
+.kredka{stroke:var(--koc);stroke-width:6px}
+.pokazane .kredka{stroke:var(--tusz)}
+.ptaszek .bialy{stroke-width:9px}
+.ptaszek .kredka{stroke-width:5px}
 .cel{position:absolute;padding:0;margin:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .cel svg{position:absolute;inset:-12% -10%;width:120%;height:124%;overflow:visible;pointer-events:none}
-.cel path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:2.4;stroke-dashoffset:0}
-.cel .bialy{stroke:#fff;stroke-width:11px;opacity:.9}
-.cel .kredka{stroke:var(--koc);stroke-width:6px}
-.cel.pokazane .kredka{stroke:var(--tusz)}
 .pudlo{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:3px solid #fff;pointer-events:none;opacity:0}
+.grzbiet,.zgiecie{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent calc(50% - 2.1cqw),rgba(60,35,15,.02) calc(50% - 1.57cqw),rgba(60,35,15,.07) calc(50% - 1.05cqw),rgba(60,35,15,.15) calc(50% - .52cqw),rgba(60,35,15,.28) 50%,rgba(60,35,15,.15) calc(50% + .52cqw),rgba(60,35,15,.07) calc(50% + 1.05cqw),rgba(60,35,15,.02) calc(50% + 1.57cqw),transparent calc(50% + 2.1cqw))}
+.zgiecie{display:none}
+.okl-rog{position:absolute;z-index:4;right:3%;top:-30px;width:clamp(84px,17%,186px);transition:opacity .25s,visibility .25s}
+.okl-rog img{display:block;width:100%;border-radius:3px;box-shadow:0 0 0 1px rgba(60,35,15,.25),0 16px 22px -10px rgba(40,20,5,.65)}
+.ks.obraca .okl-rog,.ks.lupa .okl-rog{opacity:0;visibility:hidden}
+.r2 .cala{display:block;width:100%;height:100%;object-fit:cover;border-radius:4px}
+.fakty{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pod-ks{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 24px;min-height:78px;padding:14px 20px 0}
+.pod-ks button.lacze{background:none;border:0;padding:10px 0;font:700 1rem/1.3 var(--tekst);cursor:pointer}
 .swipe{display:none}
-@media (prefers-reduced-motion:no-preference){.cel path{animation:rysuj .55s ease-out both}.pudlo{animation:pudlo .6s ease-out}}
+
+/* przewracana kartka */
+.ks.obraca{pointer-events:none}
+.ks.obraca>.r1{z-index:2;clip-path:inset(0 50% 0 0)}
+.ks.obraca>.r2{z-index:1}
+.kartka{position:absolute;z-index:3;top:0;left:50%;width:50%;height:100%;transform-origin:0 50%;transform-style:preserve-3d;will-change:transform,rotate}
+.kartka>div{position:absolute;inset:0;overflow:hidden;background:#fdf5e4;border-radius:0 4px 4px 0}
+.kartka>.tyl{transform:rotateY(180deg);border-radius:4px 0 0 4px}
+.kartka .rozk{position:absolute;top:0;width:200%;height:100%;aspect-ratio:auto}
+.kartka .przod .rozk{right:0}
+.kartka .tyl .rozk{left:0}
+.kartka>div::after{content:"";position:absolute;inset:0;opacity:0}
+.kartka .przod::after{background:linear-gradient(90deg,rgba(50,25,5,.5),rgba(50,25,5,.12) 45%,rgba(255,250,235,.35))}
+.kartka .tyl::after{background:linear-gradient(270deg,rgba(50,25,5,.55),rgba(50,25,5,.14) 45%,rgba(255,250,235,.3))}
+.kartka path{animation:none!important}
+.cien{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(40,20,5,0) 8%,rgba(40,20,5,.42) 50%,rgba(40,20,5,.42) 50%,rgba(40,20,5,0) 92%);opacity:0}
+.kartka{animation:obrot 1.35s cubic-bezier(.45,.05,.3,1) both,fala 1.35s ease-in-out both}
+/* bez backface-visibility: silnik Safari pokazywał lustrzany tył, więc strony kartki przełączają się same, gdy stoi pionowo */
+.kartka>.przod{animation:widac-przod 1.35s linear both}
+.kartka>.tyl{animation:widac-tyl 1.35s linear both}
+.kartka .przod::after{animation:blask-przod 1.35s linear both}
+.kartka .tyl::after{animation:blask-tyl 1.35s linear both}
+.cien{animation:cien 1.35s ease-in-out both}
+.kartka.wraca,.kartka.wraca>div,.kartka.wraca>div::after,.kartka.wraca+.cien{animation-direction:reverse}
+@keyframes obrot{from{rotate:y 0deg}to{rotate:y -180deg}}
+@keyframes fala{0%,100%{transform:skewY(0deg)}32%{transform:skewY(-2.4deg)}70%{transform:skewY(1.5deg)}}
+@keyframes blask-przod{0%{opacity:0}40%,100%{opacity:1}}
+@keyframes blask-tyl{0%,45%{opacity:1}100%{opacity:0}}
+@keyframes widac-przod{0%,39.81%{visibility:visible}39.82%,100%{visibility:hidden}}
+@keyframes widac-tyl{0%,39.81%{visibility:hidden}39.82%,100%{visibility:visible}}
+@keyframes cien{0%,100%{opacity:0}45%{opacity:1}}
+@media (prefers-reduced-motion:no-preference){.cel path,.ptaszek path{animation:rysuj .55s ease-out both}.pudlo{animation:pudlo .6s ease-out}}
 @keyframes rysuj{from{stroke-dashoffset:2.4}}
 @keyframes pudlo{from{opacity:.95;transform:scale(.4)}to{opacity:0;transform:scale(1.5)}}
 
-/* pasek zadań: taki sam jak pod obrazkami w książce */
-.pasek{position:sticky;bottom:0;z-index:3;background:var(--drewno);border-top:3px solid var(--drewno-c);border-bottom:3px solid var(--drewno-c);box-shadow:inset 0 2px 0 #c48f5c}
-.pasek .wrap{display:flex;align-items:stretch;gap:10px;padding-top:9px;padding-bottom:9px}
-.pasek ul{display:flex;gap:10px;list-style:none;margin:0;padding:0;flex:1 1 auto}
-.pasek li{display:flex;align-items:center;gap:11px;flex:1 1 0;min-width:0;background:var(--kartka);border:2px solid var(--drewno-c);border-radius:11px;padding:6px 12px 6px 7px;font-weight:700;line-height:1.15}
-.pasek li img{flex:none;width:50px;height:50px;border-radius:8px;display:block}
-.pasek li small{display:block;font-weight:600;font-size:.86rem;color:var(--drewno-c);font-variant-numeric:tabular-nums}
-.pasek li.jest{background:#fff}
-.pasek li.jest small{color:var(--koc-c)}
-.pasek .kr{display:none}
-.dopisek{background:#fff;padding:26px 0 0}
-.dopisek .pokaz{background:none;border:0;padding:10px 0;margin:6px 0 0;font:700 1rem/1.3 var(--tekst);cursor:pointer}
-.dopisek p{margin:0;max-width:44em;font-size:1.08rem}
-.dopisek .koniec{font-weight:700;font-size:1.2rem;margin-bottom:.4em}
+/* telefon: obraz przesuwa się palcem, pasek mieści się na szerokość, strona z lupą i strona z ciekawostkami są obok siebie */
 @media (max-width:760px){
- .scena{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+ .polecenie{padding-top:8px;padding-bottom:36px}
+ .polecenie p{font-size:1.02rem;line-height:1.38;min-height:4.14em}
+ .ks-srodek{width:calc(100% - 16px)}
+ .ks{perspective:1500px;perspective-origin:0 50%;transition:min-height .35s}
+ .rozk{aspect-ratio:auto;padding:10px 10px 12px}
+ .kadr{position:relative;left:auto;top:auto;width:auto;height:clamp(280px,calc(100svh - 398px),470px)}
+ .scena{overflow-x:auto;border-radius:13px;overscroll-behavior-x:contain;scrollbar-width:none}
  .scena::-webkit-scrollbar{display:none}
- .obraz{width:auto;height:clamp(290px,calc(100svh - 292px),480px)}
+ .obraz{width:auto;height:100%;aspect-ratio:1344/756}
+ .kadr::after{border-radius:13px}
+ .metka{left:8px;top:8px;height:auto;padding:4px;border-radius:9px;font-size:13.5px}
+ .metka span{height:auto;padding:8px 11px;border-radius:6px}
+ .metka span::before,.pasek li::before{inset:2px;border-radius:5px}
+ .pasek{position:relative;left:auto;top:auto;width:auto;height:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:9px;padding:7px;border-radius:12px}
+ .pasek li{position:relative;left:auto;top:auto;width:auto;height:auto;display:grid;justify-items:center;align-content:start;gap:5px;padding:8px 3px 9px;border-radius:8px;text-align:center}
+ .pasek .rys{position:relative;left:auto;top:auto;width:60px;height:44px;transform:none}
+ .pasek .nr~.nazwa{margin-top:0}
+ .pasek li:not([data-grupa=tosia]) .rys{margin-left:20px}
+ .pasek .nr{left:5px;top:5px;width:22px;height:22px;font-size:13px;transform:none}
+ .pasek .bonus{left:4px;top:4px;width:auto;height:auto;padding:3px 5px;border-radius:5px;font-size:8.5px}
+ .pasek .nazwa,.pasek li[data-grupa=tosia] .nazwa{position:static;transform:none;font-size:clamp(10.5px,3.1vw,12.5px);line-height:1.15;white-space:normal}
+ .grzbiet{display:none}
+ .zgiecie{display:block;background:linear-gradient(90deg,transparent calc(50% - 20px),rgba(60,35,15,.07) calc(50% - 10px),rgba(60,35,15,.26) 50%,rgba(60,35,15,.07) calc(50% + 10px),transparent calc(50% + 20px))}
+ .okl-rog{right:12px;top:-24px;width:82px}
  .swipe{display:inline}
- .dolina .haslo{padding-top:6px;padding-bottom:12px}
- .dolina .haslo p{margin-top:6px;font-size:1.03rem;line-height:1.38}
- .pasek{position:static}
- .pasek .wrap{padding:8px 12px}
- .pasek ul{gap:7px}
- .pasek li{gap:8px;padding:5px 5px 5px 5px;font-size:.92rem}
- .pasek li img{width:40px;height:40px}
- .pasek li small{font-size:.8rem}
- .pasek .dl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
- .pasek .kr{display:inline}
+ .r2{display:flex;align-items:center;padding:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+ .r2::-webkit-scrollbar{display:none}
+ .r2 .cala{flex:0 0 93%;width:93%;height:auto;aspect-ratio:2550/3300;object-position:0 0;scroll-snap-align:start}
+ .fakty{position:static;width:auto;height:auto;overflow:visible;clip-path:none;flex:0 0 100%;padding:14px 16px;scroll-snap-align:start;font-size:14px;line-height:1.3}
+ .fakty h2{font:700 21px/1 "Inter",var(--tekst);letter-spacing:0;color:#543218;text-align:center;padding:12px 10px 0;margin:0 22px;background:#fff0d6;border-radius:9px 9px 0 0;box-shadow:inset 0 2px 0 #b07a48,inset 2px 0 0 #b07a48,inset -2px 0 0 #b07a48}
+ .fakty .podtytul{margin:0 22px 10px;padding:4px 10px 10px;background:#fff0d6;border-radius:0 0 9px 9px;box-shadow:inset 0 -2px 0 #b07a48,inset 2px 0 0 #b07a48,inset -2px 0 0 #b07a48;text-align:center;font-size:11.5px;color:#8a5a30}
+ .fakty ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ .fakty li,.fakty .rozmiar,.fakty .kryjowka{display:flex;align-items:center;gap:11px;margin:0;padding:9px 11px;background:#fffbf0;border-radius:9px;box-shadow:inset 0 0 0 1px #e3cba4}
+ .fakty .rozmiar{justify-content:center;flex-wrap:wrap;margin-bottom:8px;text-align:center}
+ .fakty .rozmiar img{width:auto;height:34px}
+ .fakty li img,.fakty .kryjowka img{flex:none;width:38px;height:38px;object-fit:contain}
+ .fakty b{display:table;margin:0 0 4px;padding:3px 7px;border-radius:5px;font-size:10px;line-height:1.1;color:#fff;background:#e2842a}
+ .fakty b.jedzenie{background:#ce4c3e}
+ .fakty b.supermoc{background:#9460ae}
+ .fakty .kryjowka{margin-top:8px;background:#fff3dc;box-shadow:inset 0 0 0 2px #b07a48}
+ .fakty .kryjowka b{background:#eec272;color:#683a12}
+ .kartka{left:0;width:100%}
+ .kartka .rozk{position:relative;width:100%;height:100%}
+ .ks.obraca>.r1{clip-path:none;visibility:hidden}
+ .cien{background:linear-gradient(90deg,rgba(40,20,5,.5),rgba(40,20,5,0) 80%)}
+ .pod-ks{min-height:70px}
 }
 
 /* półka Dziobi Kids */
@@ -131,25 +216,9 @@ h2{font-size:clamp(1.75rem,5vw,2.7rem)}
 .koc figcaption{padding-top:8px;font-size:.95rem}
 @media (max-width:860px){.koc .wrap{grid-template-columns:1.1fr 1fr}.koc .slowa{grid-column:1/-1}}
 
-/* wejście do wydawnictwa: strona z książki (papier, ramka i pasek zadań jak w druku), pod nią Dziobi Kids z trzema książkami, dalej W. Dziobson i WriterMe */
-.wejscie{padding-top:clamp(12px,1.6vw,20px);padding-bottom:clamp(16px,1.9vw,26px)}
+/* wejście do wydawnictwa: otwarta książka, pod nią Dziobi Kids z trzema książkami, dalej W. Dziobson i WriterMe */
+.wejscie{padding-top:clamp(8px,1.2vw,14px)}
 .wejscie h1{font-size:clamp(1.5rem,3.1vw,2.3rem)}
-.wejscie+.dolina,.wejscie~.dopisek{background:var(--papier)}
-.wejscie+.dolina .obraz>img{-webkit-mask-image:none;mask-image:none}
-.wejscie~.dopisek{padding:20px 0 clamp(26px,3vw,40px)}
-.kadr{position:relative}
-.metka{position:absolute;z-index:2;top:12px;left:12px;margin:0;padding:.42em .9em .48em;background:var(--kartka);border:4px solid var(--drewno);box-shadow:0 0 0 2px var(--drewno-c);border-radius:11px;outline:1px dashed var(--kartka-l);outline-offset:-9px;font:400 clamp(1.12rem,2vw,1.55rem)/1.1 var(--bajka);pointer-events:none}
-@media (min-width:761px){
- /* na niskim ekranie laptopa strona z książki robi się węższa, żeby Tosia była od razu widoczna nad paskiem */
- .dorosli{--strona:min(1120px,max(740px,calc((100vh - 283px)*2.3)))}
- .wejscie+.dolina{padding-top:clamp(18px,2vw,26px)}
- .wejscie+.dolina .kadr,.wejscie+.dolina .pasek{width:calc(100% - 40px);max-width:var(--strona);margin-inline:auto}
- .wejscie~.dopisek .wrap{max-width:calc(var(--strona) + 40px)}
- .wejscie+.dolina .scena{border:3px solid var(--drewno);border-radius:16px}
- .wejscie+.dolina .pasek{margin-top:12px;border:3px solid var(--drewno-c);border-radius:15px}
- .wejscie+.dolina .pasek .wrap{max-width:none;padding:9px 10px}
- .metka{top:18px;left:18px}
-}
 .dzieci{padding:clamp(36px,4.6vw,62px) 0 clamp(44px,5.4vw,74px)}
 .dzieci .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:26px clamp(30px,5vw,72px);align-items:center}
 .dzieci h2{font:400 clamp(2.1rem,3.6vw,2.7rem)/1.08 var(--bajka);letter-spacing:0;white-space:nowrap}
