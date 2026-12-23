@@ -1,0 +1,18 @@
+@font-face{font-family:"Figtree";font-weight:300 900;font-display:swap;src:url(/assets/fonts/figtree-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:"Figtree";font-weight:300 900;font-display:swap;src:url(/assets/fonts/figtree-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(#cbe9f8 0 55%,#bfdc8f 55%);font:600 18px/1.4 "Figtree",system-ui,sans-serif;color:#42260f}
+main{max-width:560px;margin:0 auto;padding:20px 16px 32px;text-align:center}
+.seria{margin:0;font-size:15px;color:#6b4a2a}
+h1{margin:4px 0 14px;font-size:2rem;line-height:1.15}
+.karta{background:#fff6e2;border:4px solid #925e30;border-radius:28px;padding:18px}
+.zwierz{display:block;width:100%;max-width:300px;height:300px;object-fit:contain;margin:0 auto}
+button{font:inherit;color:inherit;cursor:pointer}
+.graj{width:100%;min-height:84px;margin-top:14px;font-size:1.7rem;font-weight:800;background:#ffc83d;border:4px solid #925e30;border-radius:24px}
+.graj[aria-pressed="true"],.kafel[aria-pressed="true"]{background:#f2a93b;transform:scale(.97)}
+button:focus-visible,a:focus-visible{outline:4px solid #0d2b4a;outline-offset:3px}
+.napis{margin:12px 0 0;font-size:2rem;font-weight:800;color:#925e30}
+.tablica{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.kafel{background:#fff6e2;border:3px solid #925e30;border-radius:20px;padding:10px 6px;font-size:1.05rem}
+.kafel img{display:block;width:100%;height:96px;object-fit:contain}
+.stopka{margin-top:22px;font-size:15px}.stopka a{color:#42260f}

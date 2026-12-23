@@ -1,0 +1,12 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Jak robi kura? · Dziobi Kids</title><meta name="theme-color" content="#cbe9f8"><link rel="icon" href="/assets/obrazy/ikona-48.png" sizes="48x48"><link rel="stylesheet" href="/assets/farma/farma.css"></head><body><main><p class="seria">Wyprawy Kotki Tosi · Farma z odgłosami</p><h1>Jak robi kura?</h1><div class="karta"><img class="zwierz" src="/assets/farma/kura.webp" alt="Kura" data-dzwiek="/assets/farma/kura.mp3"><button type="button" class="graj" aria-pressed="false" data-dzwiek="/assets/farma/kura.mp3">▶ Posłuchaj</button><p class="napis">Ko, ko!</p><noscript><audio controls src="/assets/farma/kura.mp3"></audio></noscript></div><p class="stopka"><a href="/kids/pl/">Dziobi Kids: nasze książki</a></p></main><script>
+let gra = null, przycisk = null;
+document.querySelectorAll('[data-dzwiek]').forEach(el => el.addEventListener('click', () => {
+  if (gra) gra.pause();
+  if (przycisk) przycisk.setAttribute('aria-pressed', 'false');
+  const b = el.tagName === 'BUTTON' ? el : document.querySelector('.graj');
+  gra = new Audio(el.dataset.dzwiek); przycisk = b;
+  b.setAttribute('aria-pressed', 'true');
+  gra.addEventListener('ended', () => b.setAttribute('aria-pressed', 'false'));
+  gra.play().catch(() => b.setAttribute('aria-pressed', 'false'));
+}));
+</script><script data-goatcounter="https://dziobistudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
