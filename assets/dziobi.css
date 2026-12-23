@@ -88,7 +88,7 @@ main.ksiazka>.wrap>p{max-width:60ch}
 .gratis span{display:block;margin-top:3px;font-size:.96rem}
 .gratis .btn{margin:0}
 @media (max-width:720px){.gratis p{flex-basis:170px}.gratis .btn{flex:1 1 100%;text-align:center}}
-/* /de/: z posta o fiszkach wchodzi się po fiszki, więc ich ramka stoi nad tytułem o nagraniach */
+/* dawne /de/: z posta o fiszkach wchodzi się po fiszki, więc ich ramka stoi nad tytułem o nagraniach */
 body.stara main:has(>.do-zeszytu){display:flex;flex-direction:column}
 body.stara main:has(>.do-zeszytu)>.dodatek{order:-1;background:var(--sun);border-color:var(--sun);color:var(--navy);font-size:1.12rem;padding:18px 20px;margin:0 0 26px}
 /* fiszki, słowo od autora, przeglądanie stron */
@@ -173,3 +173,42 @@ body.stara header.gora{background:none;padding:0}
 body.stara header.gora .wrap{max-width:1160px;margin:0 auto;padding:14px max(20px,env(safe-area-inset-right,0px)) 14px max(20px,env(safe-area-inset-left,0px))}
 body.stara .dol ul{padding:0}
 @media (max-width:560px){body.stara header.gora .wrap{padding-top:10px;padding-bottom:8px}}
+
+/* /de/: fiszki, karta do wypróbowania, zeszyt, nagrania */
+.fg{background:var(--sky);margin-top:10px}
+.fg .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,5vw,70px);align-items:center;padding-top:clamp(30px,5vw,64px);padding-bottom:clamp(36px,5.4vw,70px)}
+.fg .tag{display:inline-block;background:var(--sun);color:var(--navy);font-weight:700;border-radius:7px;padding:6px 13px;margin:0 0 16px}
+.fg h1{font-size:clamp(2.6rem,6.6vw,4.7rem);line-height:1}
+.fg .lead{font-size:clamp(1.1rem,1.8vw,1.28rem);line-height:1.45;color:var(--navy);max-width:32em;margin:18px 0 24px}
+.fg .btn{font-size:1.1rem;padding:17px 24px;margin:0 22px 8px 0}
+.fg .lacze{display:inline-block;padding:10px 0;color:var(--navy);text-decoration-color:var(--navy)}
+.stos{position:relative;width:min(100%,430px);aspect-ratio:1.62;margin:0 auto}
+.kf{position:absolute;inset:0;display:block;width:100%;background:#fff;border:0;border-radius:16px;box-shadow:0 16px 30px -16px rgba(13,43,74,.65);color:var(--navy);text-align:center;font-family:var(--tekst)}
+.kf.t1{transform:rotate(-7deg) translate(-3%,3%)}
+.kf.t2{transform:rotate(5deg) translate(3%,2%)}
+button.kf{cursor:pointer;transition:transform .16s ease-in}
+button.kf.bokiem{transform:scaleX(0)}
+.kf s{position:absolute;left:6%;right:6%;top:9%;height:5%;border-radius:4px;background:#334155}
+.kf s.der{background:#1D4ED8}.kf s.die{background:#BE123C}.kf s.das{background:#15803D}
+.kf b{display:block;font-size:clamp(1.5rem,5.4vw,2.35rem);line-height:1.2;padding:0 6%}
+.kf i{font-style:normal}.kf i.der{color:#1D4ED8}.kf i.die{color:#BE123C}.kf i.das{color:#15803D}
+.kf small{display:block;margin-top:9px;font-size:1.08rem;color:var(--muted)}
+.pod-karta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;min-height:56px;margin:30px 0 0;color:var(--navy);font-weight:600;text-align:center}
+.fg .pod-karta .btn{margin:0;font-size:1rem;padding:12px 17px}
+.zz .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,72px);align-items:center;padding-top:clamp(46px,6.4vw,84px);padding-bottom:clamp(30px,4vw,48px)}
+.zz-o{position:relative;aspect-ratio:1.12;max-width:480px;width:100%;margin:0 auto}
+.zz-o img{display:block;width:50%;position:absolute;left:25%;top:4%;border-radius:4px;box-shadow:0 18px 30px -14px rgba(13,43,74,.7)}
+.zz-o img.s{width:43%;left:3%;top:14%;transform:rotate(-7deg);border:1px solid var(--line)}
+.zz-o img.s.p{left:54%;transform:rotate(7deg)}
+.zz .nad{font-weight:700;color:var(--navy2);margin:0 0 6px}
+.zz h2{margin:0 0 14px}
+.zz ul{list-style:none;margin:20px 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;max-width:30em}
+.zz li{line-height:1.3}
+.zz li b{display:block;font:800 1.9rem/1 var(--head);color:var(--navy)}
+.zz .btn{margin:0 10px 10px 0}
+.nagr-spis{padding-top:clamp(30px,4vw,48px);padding-bottom:64px;scroll-margin-top:10px}
+.nagr-spis h2{margin-bottom:12px}
+.nagr-spis>p{max-width:60ch}
+.dni{margin:0;padding:12px 18px 16px 48px}
+.dni li{margin:7px 0}
+@media (max-width:820px){.fg .wrap,.zz .wrap{grid-template-columns:1fr}.zz .wrap>div:last-child{order:-1}.stos{width:min(88%,380px)}}
