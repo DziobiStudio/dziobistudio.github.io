@@ -294,3 +294,11 @@ h2{font-size:clamp(1.75rem,5vw,2.7rem)}
 .dinozaury li{break-inside:avoid;padding:3px 0}
 @media (max-width:760px){.karta-ks .wstep{grid-template-columns:1fr}.karta-ks .wstep>img{max-width:210px}.ostatnie{grid-template-columns:1fr}}
 @media (min-width:480px){.dinozaury{columns:3}}
+.gratis{display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap;margin:0 0 clamp(22px,3vw,36px);padding:14px 18px;background:var(--kartka);border:2px solid var(--drewno-c);border-radius:12px}
+.gratis img{flex:none;width:58px;border-radius:3px;transform:rotate(-4deg);box-shadow:0 6px 12px -5px rgba(40,20,5,.7)}
+.gratis p{flex:1 1 230px;margin:0;line-height:1.35}
+.gratis b{display:block;font:400 clamp(1.25rem,2.6vw,1.55rem)/1.2 var(--bajka)}
+.gratis span{display:block;margin-top:3px}
+.gratis-gora{padding-top:clamp(22px,3vw,36px)}
+.gratis-gora .gratis{margin-bottom:0}
+@media (max-width:620px){.gratis p{flex-basis:170px}.gratis .btn{flex:1 1 100%;text-align:center}}
