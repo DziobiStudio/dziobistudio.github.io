@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:48:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:20 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-fiszki/</link>
@@ -95,6 +95,15 @@
       <description>A year-round plan for first-time homeowners with space to record dates, costs and who did the work.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_04_home_maintenance_workbook_v2.jpg" length="160642" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_04_home_maintenance_workbook_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Important papers organizer: where documents, accounts and contacts are, in one workbook</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-eol/</link>
+      <guid isPermaLink="false">dziobistudio-pin-05-eol-planner-v2</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <description>A guided workbook that helps you record where everything is, without writing passwords in the book.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_05_end_of_life_planner_v2.jpg" length="168140" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_05_end_of_life_planner_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
