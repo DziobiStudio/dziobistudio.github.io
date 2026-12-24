@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:48 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-fiszki/</link>
@@ -104,6 +104,15 @@
       <description>A guided workbook that helps you record where everything is, without writing passwords in the book.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_05_end_of_life_planner_v2.jpg" length="168140" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_05_end_of_life_planner_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Free power outage planning spreadsheets: water, food, battery and pipe protection</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-outage/</link>
+      <guid isPermaLink="false">dziobistudio-pin-06-power-outage-v2</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Five planning tabs and a printable pack to prepare your house or apartment for a blackout. No email sign-up.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_06_power_outage_guide_v2.jpg" length="165115" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_06_power_outage_guide_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
