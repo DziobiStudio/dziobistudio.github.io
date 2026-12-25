@@ -4,6 +4,10 @@
   var tasma = document.querySelector('.tasma');
   if (!tasma) return;
   var ul = tasma.querySelector('ul'), lacza = [].slice.call(ul.querySelectorAll('a')), okno, tor, napis, powieksz, poprz, nast, nr = 0, wpis = false;
+  var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  var T = en
+    ? { label: 'Sample interior pages', zin: 'Zoom in', zout: 'Zoom out', close: 'Close', prev: 'Previous page', next: 'Next page', of: ' of ' }
+    : { label: 'Strony ze środka zeszytu', zin: 'Powiększ', zout: 'Zmniejsz', close: 'Zamknij', prev: 'Poprzednia strona', next: 'Następna strona', of: ' z ' };
   var plynnie = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
 
   /* taśma ze stronami */
@@ -30,13 +34,13 @@
   function zbuduj() {
     okno = document.createElement('dialog');
     okno.className = 'podglad';
-    okno.setAttribute('aria-label', 'Strony ze środka zeszytu');
+    okno.setAttribute('aria-label', T.label);
     var belka = document.createElement('div');
     belka.className = 'belka';
     napis = document.createElement('span');
     napis.setAttribute('role', 'status');
-    powieksz = guzik('', 'Powiększ', '', function () { duze(!okno.classList.contains('duze')); });
-    belka.append(napis, powieksz, guzik('', 'Zamknij', '', function () { okno.close(); }));
+    powieksz = guzik('', T.zin, '', function () { duze(!okno.classList.contains('duze')); });
+    belka.append(napis, powieksz, guzik('', T.close, '', function () { okno.close(); }));
     tor = document.createElement('div');
     tor.className = 'tor';
     lacza.forEach(function (a) {
@@ -48,8 +52,8 @@
       d.appendChild(i);
       tor.appendChild(d);
     });
-    poprz = guzik('strz lewo', '', 'Poprzednia strona', function () { idz(nr - 1); });
-    nast = guzik('strz prawo', '', 'Następna strona', function () { idz(nr + 1); });
+    poprz = guzik('strz lewo', '', T.prev, function () { idz(nr - 1); });
+    nast = guzik('strz prawo', '', T.next, function () { idz(nr + 1); });
     okno.append(belka, tor, poprz, nast);
     document.body.appendChild(okno);
     tor.addEventListener('scroll', function () { ustaw(Math.round(tor.scrollLeft / tor.clientWidth)); }, { passive: true });
@@ -68,12 +72,12 @@
   }
   function duze(tak) {
     okno.classList.toggle('duze', tak);
-    powieksz.textContent = tak ? 'Zmniejsz' : 'Powiększ';
+    powieksz.textContent = tak ? T.zout : T.zin;
     tor.scrollLeft = nr * tor.clientWidth;
   }
   function ustaw(n) {
     nr = Math.max(0, Math.min(lacza.length - 1, n));
-    napis.textContent = (nr + 1) + ' z ' + lacza.length + ' · ' + lacza[nr].closest('li').querySelector('span').textContent;
+    napis.textContent = (nr + 1) + T.of + lacza.length + ' · ' + lacza[nr].closest('li').querySelector('span').textContent;
     /* bieżąca strona i sąsiednie, reszta dopiero gdy będzie potrzebna */
     [].slice.call(tor.querySelectorAll('img'), Math.max(0, nr - 1), nr + 3).forEach(function (i) { if (!i.getAttribute('src')) i.src = i.getAttribute('data-src'); });
     poprz.hidden = nr === 0;
