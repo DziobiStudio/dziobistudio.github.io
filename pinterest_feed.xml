@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:22 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-fiszki/</link>
@@ -113,6 +113,33 @@
       <description>Five planning tabs and a printable pack to prepare your house or apartment for a blackout. No email sign-up.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_06_power_outage_guide_v2.jpg" length="165115" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_06_power_outage_guide_v2.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Bramble and the Whispering Lantern: Cozy Bedtime Picture Book for Ages 3 to 5</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-bramble/</link>
+      <guid isPermaLink="false">dziobistudio-pin-07-bramble</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Follow Bramble the gentle little fox and a glowing lantern guiding forest friends safely home through the twilight.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_07_bramble_lantern.jpg" length="223638" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_07_bramble_lantern.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Jak zgłosić chorobę w pracy po niemiecku: gotowe zdania z wymową</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-rozmowa-zgloszenie-choroby-w-pracy/</link>
+      <guid isPermaLink="false">dziobistudio-rozmowa-zgloszenie-choroby-w-pracy</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Gotowe zdania do szefa z polską wymową, cała rozmowa z tłumaczeniem i nagraniem oraz SMS do skopiowania.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_zgloszenie-choroby-w-pracy.jpg" length="210176" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_zgloszenie-choroby-w-pracy.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Jak umówić wizytę u lekarza po niemiecku: gotowe zdania z wymową</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-rozmowa-wizyta-u-lekarza-przez-telefon/</link>
+      <guid isPermaLink="false">dziobistudio-rozmowa-wizyta-u-lekarza-przez-telefon</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Co powiedzieć w rejestracji: zdania z polską wymową, rozmowa z tłumaczeniem i nagraniem, nazwy dolegliwości.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_wizyta-u-lekarza-przez-telefon.jpg" length="184326" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_wizyta-u-lekarza-przez-telefon.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
