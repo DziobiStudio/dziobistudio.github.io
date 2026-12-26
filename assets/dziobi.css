@@ -293,3 +293,7 @@ button.kf.bokiem{transform:scaleX(0)}
 .rz .lacze{display:inline-block;margin-top:22px}
 .rz blockquote p{margin:0 0 12px}.rz blockquote p:last-child{margin:0}.rz-drobne{font-size:.95rem;margin-top:14px}
 .rz .lead+p .btn{margin-top:20px}
+.zw-menu{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0!important}.zw-menu a{display:block;padding:9px 13px;border:2px solid var(--navy);border-radius:8px;color:var(--navy);font-weight:700;text-decoration:none}
+.zw li{position:relative;padding-right:112px}.zw-graj{position:absolute;right:0;top:14px;font:700 .95rem var(--tekst);padding:10px 12px;border:0;border-radius:8px;background:var(--sky);color:var(--navy);cursor:pointer}
+.zw.ukryte li span:not(.widac){background:#cfe0ec;color:transparent;border-radius:5px;cursor:pointer;justify-self:start}.rz .zw-ukryj{margin-left:6px}
+@media (max-width:560px){.rz .zw-ukryj{margin:10px 0 0}}
