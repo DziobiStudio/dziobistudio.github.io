@@ -81,12 +81,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .flip-cap{margin:10px auto 0;max-width:52ch;text-align:center;font-size:.96rem;color:var(--szary)}
 .flip-dlg{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(13,22,35,.96);color:#fff}
 .flip-dlg::backdrop{background:rgba(13,22,35,.96)}
-.flip-dlg-bar{position:absolute;inset:0 0 auto;height:54px;display:flex;align-items:center;gap:8px;padding:0 14px;background:rgba(0,0,0,.35)}
-.flip-dlg-cap{flex:1 1 auto;font:600 .95rem/1.2 var(--tekst);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.flip-dlg-bar button{height:38px;padding:0 13px;border:2px solid rgba(255,255,255,.85);border-radius:8px;background:none;color:#fff;font:700 .92rem/1 var(--tekst);cursor:pointer}
+.flip-dlg-bar{position:absolute;inset:0 0 auto;height:54px;display:flex;align-items:center;gap:8px;padding:0 14px;background:rgba(0,0,0,.38);z-index:2}
+.flip-dlg-cap{flex:1 1 auto;min-width:0;font:600 .95rem/1.2 var(--tekst);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.flip-dlg-bar button{flex:0 0 auto;height:38px;padding:0 13px;border:2px solid rgba(255,255,255,.85);border-radius:8px;background:none;color:#fff;font:700 .92rem/1 var(--tekst);cursor:pointer}
+.flip-dlg-bar button:hover:not(:disabled){background:rgba(255,255,255,.14)}
 .flip-dlg-bar button:disabled{opacity:.35;cursor:default}
-.flip-dlg-stage{position:absolute;inset:54px 0 0;display:flex;align-items:center;justify-content:center;padding:12px;overflow:auto}
-.flip-dlg-stage img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:4px;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.flip-dlg button:focus-visible{outline-color:#fff}
+.flip-dlg-mode[aria-pressed="true"]{background:#fff;color:var(--tusz);border-color:#fff}
+.flip-dlg-stage{position:absolute;inset:54px 0 0;display:flex;align-items:center;justify-content:center;padding:16px 20px;overflow:hidden}
+.flip-dlg-book{width:min(94vw,calc((100vh - 96px)*var(--flip-ar,1.45)));width:min(94vw,calc((100dvh - 96px)*var(--flip-ar,1.45)));max-width:1360px;flex:0 0 auto;perspective:2600px;box-shadow:0 2px 0 #e9dcc3,0 5px 0 #fff,0 6px 0 #e0cfae,0 28px 60px rgba(0,0,0,.72)}
+.flip-dlg-single{display:none;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:4px;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.55)}
+.flip-dlg.is-single .flip-dlg-stage{overflow:auto;padding:12px}
+.flip-dlg.is-single .flip-dlg-book{display:none}
+.flip-dlg.is-single .flip-dlg-single{display:block}
 @media (max-width:640px){
  .flip-wrap{max-width:360px}
  .flip-book{grid-template-columns:1fr}
@@ -94,6 +101,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  .flip-side-l{border-radius:5px}
  .flip-bar{gap:8px 10px}
  .flip-nav,.flip-zoom-btn{padding:8px 11px;font-size:.88rem}
+ .flip-dlg-bar{gap:6px;padding:0 10px}
+ .flip-dlg-bar button{padding:0 10px;font-size:.88rem}
 }
 
 /* ramka darmowego 1-stronicowego PDF do druku na stronach książek ([05.16]) */
