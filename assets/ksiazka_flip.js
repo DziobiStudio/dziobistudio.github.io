@@ -43,7 +43,27 @@
     if (g && g.count) g.count({ path: ev, title: document.title, event: true });
   }
 
-  function hiSrc(p) { return (p && (p.hi || p.src)) || ''; }
+  var hiReady = Object.create(null);
+  function hiKey(slug, url) { return slug + '|' + url; }
+  function bestSrc(p, slug) {
+    if (!p) return '';
+    return (p.hi && hiReady[hiKey(slug, p.hi)] === true) ? p.hi : (p.src || p.hi || '');
+  }
+  function warmHi(pages, slug, onReady) {
+    pages.forEach(function (p) {
+      if (!p || !p.hi || p.hi === p.src) return;
+      var k = hiKey(slug, p.hi);
+      if (hiReady[k] === true || hiReady[k] === 'loading') return;
+      hiReady[k] = 'loading';
+      var im = new Image();
+      im.onload = function () {
+        hiReady[k] = true;
+        if (onReady) onReady();
+      };
+      im.onerror = function () { hiReady[k] = false; };
+      im.src = p.hi;
+    });
+  }
 
   /* Wspólny dialog pełnoekranowy z realnym efektem 3D otwartej książki (desktop) + widokiem pojedynczej strony 1:1 */
   var dlg = null, dlgStage = null, dlgBook = null, dlgLeft = null, dlgRight = null;
@@ -181,7 +201,7 @@
     }
   }
 
-  function showDlg(pages, idx, rootEl, onSync) {
+  function showDlg(pages, idx, slug, rootEl, onSync) {
     ensureDlg();
     var flipAr = rootEl && rootEl.style.getPropertyValue('--flip-ar');
     var pageAr = rootEl && rootEl.style.getPropertyValue('--page-ar');
@@ -192,16 +212,19 @@
 
     dlgBook.classList.remove('flipping');
     [].slice.call(dlgBook.querySelectorAll('.flip-leaf')).forEach(function (el) { el.remove(); });
-    dlgState = { pages: pages, idx: idx, single: false, busy: false, onSync: onSync };
+    dlgState = { pages: pages, idx: idx, slug: slug, single: false, busy: false, onSync: onSync };
     dlgState.idx = dlgClamp(idx);
-    pages.forEach(function (p) { var s = hiSrc(p); if (s) { var im = new Image(); im.src = s; } });
     renderDlg();
     if (!dlg.open) dlg.showModal();
+    warmHi(pages, slug, function () {
+      if (dlg && dlg.open && dlgState && dlgState.slug === slug && !dlgState.busy) renderDlg();
+    });
   }
 
   function renderDlg() {
     if (!dlgState) return;
     var pages = dlgState.pages;
+    var slug = dlgState.slug;
     var bookMode = dlgIsBook();
     dlgState.idx = dlgClamp(dlgState.idx);
     dlg.classList.toggle('is-single', !bookMode);
@@ -221,11 +244,11 @@
     if (bookMode) {
       var pL = pages[dlgState.idx];
       var pR = pages[dlgState.idx + 1] || pL;
-      dlgImgL.src = hiSrc(pL);
+      dlgImgL.src = bestSrc(pL, slug);
       dlgImgL.alt = pL.alt || '';
       dlgTagL.textContent = pL.label || '';
       dlgTagL.hidden = !pL.label;
-      dlgImgR.src = hiSrc(pR);
+      dlgImgR.src = bestSrc(pR, slug);
       dlgImgR.alt = pR.alt || '';
       dlgTagR.textContent = pR.label || '';
       dlgTagR.hidden = !pR.label;
@@ -241,7 +264,7 @@
       dlgCap.textContent = lbl + T.spread + ' ' + sp + ' ' + T.of + ' ' + spTot;
     } else {
       var p = pages[dlgState.idx];
-      dlgSingleImg.src = hiSrc(p);
+      dlgSingleImg.src = bestSrc(p, slug);
       dlgSingleImg.alt = p.alt || '';
       dlgCap.textContent = (p.label ? p.label + ' \u00b7 ' : '') + (dlgState.idx + 1) + ' ' + T.of + ' ' + pages.length;
     }
@@ -262,6 +285,7 @@
     /* 3D przewracanie kartki na pełnym ekranie (ten sam mechanizm bez innerHTML) */
     dlgState.busy = true;
     var pages = dlgState.pages;
+    var slug = dlgState.slug;
     var forward = target > dlgState.idx;
     var oldL = pages[dlgState.idx], oldR = pages[dlgState.idx + 1] || oldL;
     var newL = pages[target], newR = pages[target + 1] || newL;
@@ -273,26 +297,26 @@
     var fFront = document.createElement('div');
     fFront.className = 'flip-face flip-front';
     var iFront = document.createElement('img');
-    iFront.src = hiSrc(forward ? oldR : oldL);
+    iFront.src = bestSrc(forward ? oldR : oldL, slug);
     iFront.alt = '';
     fFront.appendChild(iFront);
 
     var fBack = document.createElement('div');
     fBack.className = 'flip-face flip-back';
     var iBack = document.createElement('img');
-    iBack.src = hiSrc(forward ? newL : newR);
+    iBack.src = bestSrc(forward ? newL : newR, slug);
     iBack.alt = '';
     fBack.appendChild(iBack);
 
     leaf.append(fFront, fBack);
 
     if (forward) {
-      dlgImgR.src = hiSrc(newR);
+      dlgImgR.src = bestSrc(newR, slug);
       dlgImgR.alt = newR.alt || '';
       dlgTagR.textContent = newR.label || '';
       dlgTagR.hidden = !newR.label;
     } else {
-      dlgImgL.src = hiSrc(newL);
+      dlgImgL.src = bestSrc(newL, slug);
       dlgImgL.alt = newL.alt || '';
       dlgTagL.textContent = newL.label || '';
       dlgTagL.hidden = !newL.label;
@@ -491,7 +515,7 @@
 
     function openFullScreen(startIdx) {
       licz('look-inside-zoom-' + slug);
-      showDlg(pages, startIdx, root, function (newIdx) {
+      showDlg(pages, startIdx, slug, root, function (newIdx) {
         if (!busy) { idx = clampIndex(newIdx); paint(); }
       });
     }
