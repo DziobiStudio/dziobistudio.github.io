@@ -1,40 +1,60 @@
-/* Interaktywny podgląd "Look inside" w formie otwartej książki z przewracaniem kartek ([05.34], 2026-12-25).
-   Desktop (>640px): otwarta rozkładówka (lewa + prawa strona), cień grzbietu i 3D przewracanie kartki po kliknięciu.
-   Telefon (<=640px): pojedyncza czytelna strona z gestem przesunięcia palcem i przyciskami Poprzednia/Następna.
-   Zero bibliotek zewnętrznych, pełne wsparcie klawiatury i powiększenia na pełny ekran. */
+/* Interaktywny podgląd "Look inside" w formie otwartej książki z 3D przewracaniem kartek ([05.34]/[05.35]).
+   Desktop (>640px): otwarta rozkładówka (lewa + prawa strona), cień grzbietu i 3D przewracanie po kliknięciu.
+   Telefon (<=640px): pojedyncza czytelna strona z gestem przesunięcia palcem (sprawdzana oś X vs Y).
+   Bezpieczny DOM (createElement, zero innerHTML na ścieżkach), pełna dostępność ARIA i zachowany fokus kropek. */
 (function () {
   var books = [].slice.call(document.querySelectorAll('[data-flipbook]'));
   if (!books.length) return;
 
   var pl = (document.documentElement.lang || '').toLowerCase().indexOf('pl') === 0;
   var T = pl
-    ? { prev: 'Poprzednia', next: 'Następna', spread: 'Rozkładówka', page: 'Strona', of: 'z', zoom: 'Powiększ', close: 'Zamknij', hint: 'Kliknij stronę lub użyj przycisków, aby przewrócić kartkę.' }
-    : { prev: 'Previous', next: 'Next', spread: 'Spread', page: 'Page', of: 'of', zoom: 'Zoom in', close: 'Close', hint: 'Click a page or use the arrows to flip through.' };
+    ? { prev: 'Poprzednia', next: 'Następna', spread: 'Rozkładówka', page: 'Strona', of: 'z', close: 'Zamknij', zoom: 'Powiększ na pełny ekran', dlg: 'Podgląd strony na pełnym ekranie' }
+    : { prev: 'Previous', next: 'Next', spread: 'Spread', page: 'Page', of: 'of', close: 'Close', zoom: 'Open full screen', dlg: 'Full screen page preview' };
 
   function licz(ev) {
     var g = window.goatcounter;
     if (g && g.count) g.count({ path: ev, title: document.title, event: true });
   }
 
-  /* Wspólny lekki dialog powiększenia na pełny ekran */
+  /* Wspólny lekki dialog powiększenia na pełny ekran (dostępny dla czytników ekranu) */
   var dlg = null, dlgImg = null, dlgCap = null, dlgPrev = null, dlgNext = null, dlgState = null;
   function ensureDlg() {
     if (dlg) return;
     dlg = document.createElement('dialog');
     dlg.className = 'flip-dlg';
-    dlg.innerHTML =
-      '<div class="flip-dlg-bar"><span class="flip-dlg-cap"></span>' +
-      '<button type="button" class="flip-dlg-prev" aria-label="' + T.prev + '">&#8592;</button>' +
-      '<button type="button" class="flip-dlg-next" aria-label="' + T.next + '">&#8594;</button>' +
-      '<button type="button" class="flip-dlg-close">' + T.close + '</button></div>' +
-      '<div class="flip-dlg-stage"><img alt=""></div>';
+    dlg.setAttribute('aria-label', T.dlg);
+    dlg.setAttribute('aria-modal', 'true');
+    var bar = document.createElement('div');
+    bar.className = 'flip-dlg-bar';
+    dlgCap = document.createElement('span');
+    dlgCap.className = 'flip-dlg-cap';
+    dlgPrev = document.createElement('button');
+    dlgPrev.type = 'button';
+    dlgPrev.className = 'flip-dlg-prev';
+    dlgPrev.setAttribute('aria-label', T.prev);
+    dlgPrev.textContent = '\u2190';
+    dlgNext = document.createElement('button');
+    dlgNext.type = 'button';
+    dlgNext.className = 'flip-dlg-next';
+    dlgNext.setAttribute('aria-label', T.next);
+    dlgNext.textContent = '\u2192';
+    var closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'flip-dlg-close';
+    closeBtn.textContent = T.close;
+    bar.append(dlgCap, dlgPrev, dlgNext, closeBtn);
+
+    var stage = document.createElement('div');
+    stage.className = 'flip-dlg-stage';
+    dlgImg = document.createElement('img');
+    dlgImg.alt = '';
+    stage.appendChild(dlgImg);
+
+    dlg.append(bar, stage);
     document.body.appendChild(dlg);
-    dlgImg = dlg.querySelector('img');
-    dlgCap = dlg.querySelector('.flip-dlg-cap');
-    dlgPrev = dlg.querySelector('.flip-dlg-prev');
-    dlgNext = dlg.querySelector('.flip-dlg-next');
-    dlg.querySelector('.flip-dlg-close').addEventListener('click', function () { dlg.close(); });
-    dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('flip-dlg-stage')) dlg.close(); });
+
+    closeBtn.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target === stage) dlg.close(); });
     dlgPrev.addEventListener('click', function () { moveDlg(-1); });
     dlgNext.addEventListener('click', function () { moveDlg(1); });
     dlg.addEventListener('keydown', function (e) {
@@ -59,7 +79,7 @@
     var p = dlgState.pages[dlgState.idx];
     dlgImg.src = p.hi || p.src;
     dlgImg.alt = p.alt || '';
-    dlgCap.textContent = (p.label ? p.label + ' — ' : '') + (dlgState.idx + 1) + ' ' + T.of + ' ' + dlgState.pages.length;
+    dlgCap.textContent = (p.label ? p.label + ' \u00b7 ' : '') + (dlgState.idx + 1) + ' ' + T.of + ' ' + dlgState.pages.length;
     dlgPrev.disabled = dlgState.idx <= 0;
     dlgNext.disabled = dlgState.idx >= dlgState.pages.length - 1;
   }
@@ -74,6 +94,7 @@
     var idx = 0;
     var busy = false;
     var counted = false;
+    var lastDotMode = null;
 
     var stage = root.querySelector('.flip-book');
     var leftBtn = root.querySelector('.flip-side-l');
@@ -97,28 +118,39 @@
       return Math.max(0, Math.min(maxStart(), n));
     }
 
-    function preload(i) {
-      [i, i + 1, i + 2, i + 3].forEach(function (k) {
-        if (pages[k]) { var im = new Image(); im.src = pages[k].src; }
+    function preloadAll() {
+      pages.forEach(function (p) {
+        if (p && p.src) { var im = new Image(); im.src = p.src; }
       });
     }
 
-    function buildDots() {
-      var total = isMobile() ? pages.length : Math.ceil(pages.length / 2);
-      var active = isMobile() ? idx : Math.floor(idx / 2);
-      dotsWrap.innerHTML = '';
-      for (var i = 0; i < total; i++) {
-        (function (pos) {
-          var b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'flip-dot' + (pos === active ? ' active' : '');
-          b.setAttribute('aria-label', (isMobile() ? T.page : T.spread) + ' ' + (pos + 1));
-          b.addEventListener('click', function () {
-            var target = isMobile() ? pos : pos * 2;
-            if (target !== idx) flipTo(target);
-          });
-          dotsWrap.appendChild(b);
-        })(i);
+    function syncDots() {
+      var mob = isMobile();
+      var total = mob ? pages.length : Math.ceil(pages.length / 2);
+      var active = mob ? idx : Math.floor(idx / 2);
+      if (lastDotMode !== mob || dotsWrap.children.length !== total) {
+        lastDotMode = mob;
+        dotsWrap.textContent = '';
+        for (var i = 0; i < total; i++) {
+          (function (pos) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'flip-dot';
+            b.setAttribute('aria-label', (mob ? T.page : T.spread) + ' ' + (pos + 1));
+            b.addEventListener('click', function () {
+              var target = isMobile() ? pos : pos * 2;
+              if (target !== idx) flipTo(target);
+            });
+            dotsWrap.appendChild(b);
+          })(i);
+        }
+      }
+      for (var j = 0; j < dotsWrap.children.length; j++) {
+        var btn = dotsWrap.children[j];
+        var isAct = j === active;
+        btn.classList.toggle('active', isAct);
+        if (isAct) btn.setAttribute('aria-current', 'true');
+        else btn.removeAttribute('aria-current');
       }
     }
 
@@ -131,19 +163,25 @@
       tagL.textContent = pL.label || '';
       tagL.hidden = !pL.label;
 
+      var atStart = idx <= 0;
+      var atEnd = idx >= maxStart();
+      prevBtn.disabled = atStart;
+      nextBtn.disabled = atEnd;
+      leftBtn.classList.toggle('can-turn', !isMobile() && !atStart);
+      rightBtn.classList.toggle('can-turn', !atEnd);
+
+      /* Dostępne etykiety łączą opis strony (alt) z realną akcją kliknięcia */
+      var actL = isMobile() || atStart ? T.zoom : T.prev;
+      leftBtn.setAttribute('aria-label', (pL.alt ? pL.alt + ' \u00b7 ' : '') + actL);
+
       if (!isMobile()) {
         imgR.src = pR.src;
         imgR.alt = pR.alt || '';
         tagR.textContent = pR.label || '';
         tagR.hidden = !pR.label;
+        var actR = atEnd ? T.zoom : T.next;
+        rightBtn.setAttribute('aria-label', (pR.alt ? pR.alt + ' \u00b7 ' : '') + actR);
       }
-
-      var atStart = idx <= 0;
-      var atEnd = idx >= maxStart();
-      prevBtn.disabled = atStart;
-      nextBtn.disabled = atEnd;
-      leftBtn.classList.toggle('can-turn', !atStart);
-      rightBtn.classList.toggle('can-turn', !atEnd);
 
       if (isMobile()) {
         counter.textContent = T.page + ' ' + (idx + 1) + ' ' + T.of + ' ' + pages.length;
@@ -154,8 +192,7 @@
         counter.textContent = T.spread + ' ' + sp + ' ' + T.of + ' ' + spTot;
         caption.textContent = pL.cap || pR.cap || '';
       }
-      buildDots();
-      preload(idx);
+      syncDots();
     }
 
     function flipTo(target) {
@@ -172,7 +209,7 @@
         return;
       }
 
-      /* 3D przewracanie kartki po grzbiecie na desktopie */
+      /* 3D przewracanie kartki po grzbiecie na desktopie (bezpieczne createElement) */
       busy = true;
       var oldL = pages[idx], oldR = pages[idx + 1];
       var newL = pages[target], newR = pages[target + 1];
@@ -180,13 +217,23 @@
       var leaf = document.createElement('div');
       leaf.className = 'flip-leaf ' + (forward ? 'fwd' : 'bwd');
       leaf.setAttribute('aria-hidden', 'true');
-      var frontSrc = forward ? oldR.src : oldL.src;
-      var backSrc = forward ? newL.src : newR.src;
-      leaf.innerHTML =
-        '<div class="flip-face flip-front"><img src="' + frontSrc + '" alt=""></div>' +
-        '<div class="flip-face flip-back"><img src="' + backSrc + '" alt=""></div>';
 
-      /* Pod spodem od razu odsłaniamy stronę docelową po stronie, z której rusza kartka */
+      var fFront = document.createElement('div');
+      fFront.className = 'flip-face flip-front';
+      var iFront = document.createElement('img');
+      iFront.src = forward ? oldR.src : oldL.src;
+      iFront.alt = '';
+      fFront.appendChild(iFront);
+
+      var fBack = document.createElement('div');
+      fBack.className = 'flip-face flip-back';
+      var iBack = document.createElement('img');
+      iBack.src = forward ? newL.src : newR.src;
+      iBack.alt = '';
+      fBack.appendChild(iBack);
+
+      leaf.append(fFront, fBack);
+
       if (forward) {
         imgR.src = newR.src;
         imgR.alt = newR.alt || '';
@@ -210,7 +257,7 @@
         busy = false;
         paint();
       }
-      leaf.addEventListener('animationend', finish, { once: true });
+      leaf.addEventListener('animationend', function (e) { if (e.target === leaf) finish(); });
       setTimeout(finish, 750);
     }
 
@@ -232,24 +279,28 @@
       });
     }
 
-    /* Klawiatura na kontenerze */
     root.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowRight') { e.preventDefault(); flipTo(idx + stepSize()); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); flipTo(idx - stepSize()); }
     });
 
-    /* Przesuwanie palcem na telefonie */
-    var touchX = 0;
-    stage.addEventListener('touchstart', function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+    /* Przesuwanie palcem na telefonie z weryfikacją osi (pionowy scroll nie przewraca kartki) */
+    var touchX = 0, touchY = 0;
+    stage.addEventListener('touchstart', function (e) {
+      touchX = e.touches[0].clientX;
+      touchY = e.touches[0].clientY;
+    }, { passive: true });
     stage.addEventListener('touchend', function (e) {
       var dx = e.changedTouches[0].clientX - touchX;
-      if (Math.abs(dx) > 42) {
+      var dy = e.changedTouches[0].clientY - touchY;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.4) {
         if (dx < 0) flipTo(idx + stepSize());
         else flipTo(idx - stepSize());
       }
     }, { passive: true });
 
     if (mq.addEventListener) mq.addEventListener('change', paint);
+    preloadAll();
     paint();
   });
 })();
