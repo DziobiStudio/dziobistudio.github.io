@@ -1,0 +1,83 @@
+.lam *, .lam { box-sizing: border-box }
+.lam {--bg: #e4f3fb; --ink: #0e2a4a; --muted: #47637f; --line: #a9c9dc; --panel: #ffffff;
+  --cell: #ffffff; --cell-ink: #0e2a4a; --block: #0e2a4a; --word: #bfe4f7; --here: #ffc63d; --here-ink: #0e2a4a;
+  --good: #16633f; --good-bg: #d5efdf; --bad: #b3261e; --bad-bg: #ffd9d3; --key: #ffffff;
+  --display: "Schibsted Grotesk", "Arial Black", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;}
+.lam button {font: inherit; color: inherit; cursor: pointer}
+.lam button:focus-visible {outline: 3px solid var(--here); outline-offset: 2px}
+.lam .play {display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr)}
+.lam .levels {display: flex; flex-wrap: wrap; gap: 8px}
+.lam .levels button {border: 2px solid var(--ink); background: transparent; border-radius: 6px; padding: 7px 13px; font-weight: 600}
+.lam .levels button[aria-pressed="true"] {background: var(--ink); color: var(--bg)}
+.lam .board {display: grid; background: var(--block); border: 2px solid var(--block); gap: 1px; width: 100%; max-width: 640px; touch-action: manipulation}
+.lam .board > * {aspect-ratio: 1; min-width: 0; position: relative; border: 0; padding: 0; border-radius: 0}
+.lam .board button {background: var(--cell); color: var(--cell-ink); font: 700 clamp(.72rem, 3.3vw, 1.35rem)/1 var(--body); display: grid; place-items: center}
+.lam .board button.word {background: var(--word)}
+.lam .board button.bad {background: var(--bad-bg); color: var(--bad)}
+.lam .board button.here {background: var(--here); color: var(--here-ink)}
+.lam .board button:focus-visible {outline: 2px solid var(--here-ink); outline-offset: -3px}
+.lam .board small {position: absolute; left: 1px; top: 1px; font: 600 clamp(.36rem, 1.5vw, .62rem)/1 var(--body)}
+.lam .board.search {background: var(--panel); border-color: var(--line); gap: 0}
+.lam .board.search button {background: transparent; color: var(--ink); font-weight: 600}
+.lam .board.search button.found {background: var(--good-bg); color: var(--good)}
+.lam .board.search button.here {background: var(--here); color: var(--here-ink)}
+.lam .words {background: var(--panel); border-radius: 8px; padding: 0 14px}
+.lam .words summary {padding: 11px 0; font-weight: 600; cursor: pointer}
+.lam .words > div {display: grid; gap: 14px 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); padding: 2px 0 16px}
+.lam .words h3 {font: 800 .9rem/1.2 var(--display); margin: 0 0 4px}
+.lam .words ul {list-style: none; margin: 0; padding: 0}
+.lam .words li {display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 3px 0; border-top: 1px solid var(--line)}
+.lam .words b {font-weight: 600; overflow-wrap: anywhere}
+.lam .board i {position: absolute; right: 1px; bottom: 1px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: .45}
+.lam .side {display: grid; gap: 12px; min-width: 0; align-content: start}
+.lam .clue {background: var(--panel); border-radius: 8px; padding: 12px 14px; display: grid; grid-template-columns: 40px minmax(0, 1fr) 40px; gap: 8px; align-items: center; min-height: 84px}
+.lam .clue button {border: 1px solid var(--line); background: transparent; border-radius: 6px; height: 44px; font-size: 1.2rem}
+.lam .clue b {display: block; font-size: .8rem; letter-spacing: .04em; color: var(--muted)}
+.lam .clue span {font-weight: 600; font-size: 1.05rem; line-height: 1.35}
+.lam .learned {min-height: 1.5em; font-weight: 600}
+.lam .learned.ok {color: var(--good)}
+.lam .keys {display: grid; gap: 5px; max-width: 640px; user-select: none}
+.lam .keys div {display: flex; gap: 4px}
+.lam .keys button {flex: 1 1 0; min-width: 0; height: 44px; border: 1px solid var(--line); border-radius: 5px; background: var(--key); font-weight: 600; padding: 0}
+.lam .keys button.wide {flex-grow: 2}
+.lam .tools {display: flex; flex-wrap: wrap; gap: 8px}
+.lam .tools button {border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 9px 13px; font-weight: 600}
+.lam .phrase {display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center}
+.lam .phrase strong {font: 800 .85rem/1 var(--display); letter-spacing: .06em}
+.lam .phrase div {display: flex; gap: 2px}
+.lam .phrase div span {width: 22px; height: 26px; border: 1px solid var(--ink); display: grid; place-items: center; font-weight: 700; background: var(--cell); color: var(--cell-ink)}
+.lam .phrase em {font-style: normal; color: var(--muted); flex-basis: 100%}
+.lam .phrase.ok em {color: var(--good); font-weight: 600}
+.lam .lists {display: grid; gap: 20px}
+.lam .lists h3 {font: 800 .95rem/1 var(--display); letter-spacing: .04em; margin: 0 0 8px}
+.lam .lists ol {list-style: none; margin: 0; padding: 0; display: grid}
+.lam .lists li button {width: 100%; text-align: left; background: none; border: 0; border-radius: 4px; padding: 6px; display: grid; grid-template-columns: 1.9em minmax(0, 1fr); gap: 6px; line-height: 1.35}
+.lam .lists li b {text-align: right; font-variant-numeric: tabular-nums}
+.lam .lists li.now button {background: var(--word); color: var(--cell-ink)}
+.lam .lists li.done {color: var(--good)}
+.lam .lists.find {grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0 28px}
+.lam .find p {padding: 6px 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 2px 10px}
+.lam .find p b {color: var(--good)}
+.lam .play[data-kind="search"] :is(.clue, .keys, .phrase, #check) {display: none}
+.lam .play[data-kind="cross"] #help {display: none}
+.lam .sheets {display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr))}
+.lam figure {margin: 0; display: grid; gap: 8px; min-width: 0; align-content: start}
+.lam .sheet {overflow: auto; border: 1px solid var(--line); background: #fff; padding: 0; display: block; width: 100%; border-radius: 0; cursor: zoom-in}
+.lam .sheet img {display: block; width: 100%; max-width: none; height: auto}
+.lam .sheet.zoom {cursor: zoom-out; max-height: 78vh}
+.lam .sheet.zoom img {width: 230%}
+.lam figcaption {color: var(--muted)}
+.lam .intro {display: grid; gap: 10px}
+.lam .facts {display: grid; gap: 14px 32px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin: 0; padding: 0; list-style: none}
+.lam .facts b {display: block}
+@media (min-width: 900px) { .lam .play {grid-template-columns: minmax(0, 640px) minmax(0, 1fr); column-gap: 32px}
+.lam .levels, .lam .words {grid-column: 1 / -1}
+.lam .lists {grid-column: 1 / -1; grid-template-columns: 1fr 1fr} }
+.lam { margin-top: 26px }
+.lam .words { background: var(--bg); border: 0 }
+.lam .words summary { display: block; position: static; padding: 11px 0; background: none }
+.lam .words summary::before { content: '▸ '; position: static; display: inline; background: none; color: inherit; font: inherit; width: auto; height: auto; margin: 0; padding: 0 }
+.lam .words[open] summary::before { content: '▾ ' }
+.lam .words summary::after { content: none }
+.lam .words > div { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)) }
