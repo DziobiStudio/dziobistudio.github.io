@@ -307,3 +307,4 @@ button.kf.bokiem{transform:scaleX(0)}
 .zw li{position:relative;padding-right:112px}.zw-graj{position:absolute;right:0;top:14px;font:700 .95rem var(--tekst);padding:10px 12px;border:0;border-radius:8px;background:var(--sky);color:var(--navy);cursor:pointer}
 .zw.ukryte li span:not(.widac){background:#cfe0ec;color:transparent;border-radius:5px;cursor:pointer;justify-self:start}.rz .zw-ukryj{margin-left:6px}
 @media (max-width:560px){.rz .zw-ukryj{margin:10px 0 0}}
+.rz-zd small{font-weight:700;color:#24547f}
