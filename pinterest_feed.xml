@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:10:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:29 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-fiszki/</link>
@@ -149,6 +149,15 @@
       <description>Gotowe dialogi i ćwiczenia do codziennych spraw w Niemczech. Podgląd 10 stron na stronie książki.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni_v3.jpg" length="162179" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_02_niemiecki_90_dni_v3.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Read-aloud picture book about kindness and friendship for kids ages 3 to 5</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-tosia/</link>
+      <guid isPermaLink="false">dziobistudio-pin-03-tosia-v3</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>A calm, short story for the end of the day with warm illustrations and a seek-and-find game to play together.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_03_tosia_bedtime_book_v3.jpg" length="455954" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_03_tosia_bedtime_book_v3.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
       <title>Free Kindle dinosaur look and find book for toddlers (Dec 25-29)</title>
@@ -311,6 +320,24 @@
       <description>Co z moim wnioskiem i jakiego dokumentu brakuje: zdania do urzędu z polską wymową, tłumaczeniem i nagraniem.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_pytanie-o-wniosek-w-urzedzie.jpg" length="208126" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_pytanie-o-wniosek-w-urzedzie.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Rozmowa kwalifikacyjna po niemiecku: zwroty: gotowe zdania z wymową</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-rozmowa-rozmowa-kwalifikacyjna/</link>
+      <guid isPermaLink="false">dziobistudio-rozmowa-rozmowa-kwalifikacyjna</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Pytania na rozmowie o pracę po niemiecku i gotowe odpowiedzi: zdania z polską wymową, przykładowa rozmowa z tłumaczeniem i nagraniem.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_rozmowa-kwalifikacyjna.jpg" length="208361" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_rozmowa-kwalifikacyjna.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Jak wezwać karetkę po niemiecku: gotowe zdania z wymową</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-rozmowa-wezwanie-karetki-112/</link>
+      <guid isPermaLink="false">dziobistudio-rozmowa-wezwanie-karetki-112</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Telefon na 112 po niemiecku: co się stało, gdzie jesteś, kto jest ranny. Zdania z polską wymową i nagraniem.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_wezwanie-karetki-112.jpg" length="179245" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_wezwanie-karetki-112.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
