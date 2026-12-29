@@ -86,7 +86,8 @@
     DATA.items.forEach((item) => {
       const st = itemState(item.id);
       const count = Object.keys(st.notes).length + (st.overallNote ? 1 : 0);
-      const opt = el("option", null, count ? `${item.title} (${count})` : item.title);
+      const label = item.menuLabel || item.title;
+      const opt = el("option", null, count ? `${label} (${count})` : label);
       opt.value = item.id;
       if (item.id === state.activeId) opt.selected = true;
       els.bookSelect.appendChild(opt);

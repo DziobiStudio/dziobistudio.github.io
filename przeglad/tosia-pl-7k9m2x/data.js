@@ -1,11 +1,788 @@
 window.TOSIA_DRAFTS = {
-  "generatedAt": "2026-12-29 23:00",
+  "generatedAt": "2026-12-29 23:20",
   "lang": "pl",
   "items": [
     {
+      "id": "tosia_film_promyk",
+      "kind": "film",
+      "badge": "Gratis + Film · priorytet",
+      "menuLabel": "Gratis + Film: Tosia i ostatni promyk (PDF + MP4)",
+      "title": "Tosia i ostatni promyk",
+      "subtitle": "Film 60 s + darmowa bajka PDF",
+      "meta": {
+        "Format": "Film 60 s + darmowa bajka PDF"
+      },
+      "notes": [
+        "2026-12-24, Claude Code, zadanie `[05.30]`. Pomysł Wojtka: animacja z Gemini na social media jako zachęta do książek; historia nie idzie na KDP, będzie darmowym PDF.",
+        "Zimą słońca w domu jest akurat na jedną kotkę. Tosia uważa, że na nią.",
+        "Czy Wasz kot też pilnuje słonecznej plamy?"
+      ],
+      "spreads": [
+        {
+          "id": "tosia_film_promyk:sc_01",
+          "heading": "1. Moje słońce (0:00 – 0:07)",
+          "pages": [
+            {
+              "page": 1,
+              "type": "scena",
+              "title": "1. Moje słońce (0:00 – 0:07)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc01:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Na podłodze jeden ciepły kwadrat słońca, Tosia leży dokładnie w nim. Kwadrat zaczyna uciekać, a ona przybija go łapą i patrzy prosto w kamerę."
+                },
+                {
+                  "id": "tosia_film_promyk:sc01:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„To słońce jest MOJE.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_02",
+          "heading": "2. Pościg (0:07 – 0:14)",
+          "pages": [
+            {
+              "page": 2,
+              "type": "scena",
+              "title": "2. Pościg (0:07 – 0:14)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc02:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Słońce przesunęło się pod kanapę. Tosia czołga się za nim na brzuchu. Wstawać nie zamierza."
+                },
+                {
+                  "id": "tosia_film_promyk:sc02:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„Stój!”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_03",
+          "heading": "3. Wpada Iwi (0:14 – 0:23)",
+          "pages": [
+            {
+              "page": 3,
+              "type": "scena",
+              "title": "3. Wpada Iwi (0:14 – 0:23)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc03:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Iwi rozkłada się na środku słońca łapami do góry. Tosia myśli sekundę, popycha kłębek, Iwi gna za nim. Słońce znowu jest Tosi."
+                },
+                {
+                  "id": "tosia_film_promyk:sc03:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„Czy słońce to naleśnik?” potem „Patrz, Iwi, kłębek!”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_04",
+          "heading": "4. Plan z lusterkiem (0:23 – 0:30)",
+          "pages": [
+            {
+              "page": 4,
+              "type": "scena",
+              "title": "4. Plan z lusterkiem (0:23 – 0:30)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc04:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Słońce prawie zaszło. Tosia łapie ostatni promyk w lusterko i kieruje go prosto na swoją poduszkę."
+                },
+                {
+                  "id": "tosia_film_promyk:sc04:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„Plan genialny.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_05",
+          "heading": "5. Prawie genialny (0:30 – 0:37)",
+          "pages": [
+            {
+              "page": 5,
+              "type": "scena",
+              "title": "5. Prawie genialny (0:30 – 0:37)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc05:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Iwi wraca i poluje na kropkę światła. Lecą poduszki, kłębek i cały plan. Nic się nie tłucze."
+                },
+                {
+                  "id": "tosia_film_promyk:sc05:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„…prawie.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_06",
+          "heading": "6. Czerwony koc (0:37 – 0:47)",
+          "pages": [
+            {
+              "page": 6,
+              "type": "scena",
+              "title": "6. Czerwony koc (0:37 – 0:47)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc06:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Zmrok, zimno. Iwi drży zwinięta w kulkę. Tosia wzdycha, przyciąga koc i przykrywa obie. Udaje, że ją to drażni."
+                },
+                {
+                  "id": "tosia_film_promyk:sc06:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„Czy słońce poszło spać beze mnie?” potem „No dobrze. Tylko dzisiaj.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_07",
+          "heading": "7. Pasek zdradza (0:47 – 0:55)",
+          "pages": [
+            {
+              "page": 7,
+              "type": "scena",
+              "title": "7. Pasek zdradza (0:47 – 0:55)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc07:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "Noc, spod koca świeci tylko biały pasek. Wchodzą kapcie (same nogi), zapala się lampka. Tosia naciąga koc na pasek."
+                },
+                {
+                  "id": "tosia_film_promyk:sc07:b2",
+                  "kind": "napis",
+                  "label": "Napis na ekranie",
+                  "text": "„Tu jesteś, Tosiu!”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:sc_08",
+          "heading": "Plansza końcowa (0:55 – 1:00)",
+          "pages": [
+            {
+              "page": 8,
+              "type": "scena",
+              "title": "Plansza końcowa (0:55 – 1:00)",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:sc08:b1",
+                  "kind": "opis",
+                  "label": "Akcja / obraz",
+                  "text": "„Tosia. Kotka, którą zdradza biały pasek.” / Bajka PDF za darmo i książeczki: krótki adres na naszej stronie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_film_promyk:pdf_all",
+          "heading": "Tekst darmowej bajki (PDF)",
+          "pages": [
+            {
+              "page": 9,
+              "type": "tekst",
+              "title": "Tekst bajki do PDF",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_film_promyk:pdf_01_1",
+                  "kind": "tekst",
+                  "label": "Plansza 1",
+                  "text": "Zimą słońca jest mało. Tego popołudnia w całym domu został tylko jeden ciepły kwadrat. Leżała na nim Tosia."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_02",
+                  "kind": "tekst",
+                  "label": "Plansza 1",
+                  "text": "„To słońce”, powiedziała, „jest moje”."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_02_1",
+                  "kind": "tekst",
+                  "label": "Plansza 2",
+                  "text": "Kwadrat ruszył w stronę kanapy. Tosia przycisnęła go łapą."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_04",
+                  "kind": "tekst",
+                  "label": "Plansza 2",
+                  "text": "„Stój!”"
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_05",
+                  "kind": "tekst",
+                  "label": "Plansza 2",
+                  "text": "Nie posłuchał."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_03_1",
+                  "kind": "tekst",
+                  "label": "Plansza 3",
+                  "text": "Czołgała się za nim przez cały pokój. Wstawać nie zamierzała."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_04_1",
+                  "kind": "tekst",
+                  "label": "Plansza 4",
+                  "text": "Wtedy w sam środek słońca wturlała się Iwi, łapami do góry."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_08",
+                  "kind": "tekst",
+                  "label": "Plansza 4",
+                  "text": "„Czy słońce to naleśnik?”, zapytała."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_09",
+                  "kind": "tekst",
+                  "label": "Plansza 4",
+                  "text": "Tosia popchnęła kłębek. „Patrz, Iwi, ucieka!”"
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_10",
+                  "kind": "tekst",
+                  "label": "Plansza 4",
+                  "text": "I Iwi pognała."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_05_1",
+                  "kind": "tekst",
+                  "label": "Plansza 5",
+                  "text": "Słońce też uciekało. Tosia miała plan. Bardzo dobry plan. Z lusterkiem."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_12",
+                  "kind": "tekst",
+                  "label": "Plansza 5",
+                  "text": "Złapała ostatni promyk i posłała go prosto na swoją poduszkę."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_06_1",
+                  "kind": "tekst",
+                  "label": "Plansza 6",
+                  "text": "O jednym zapomniała: Iwi uwielbia uciekające kropki."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_14",
+                  "kind": "tekst",
+                  "label": "Plansza 6",
+                  "text": "Poleciały poduszki, poleciał kłębek, poleciał plan."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_07_1",
+                  "kind": "tekst",
+                  "label": "Plansza 7",
+                  "text": "Słońce zaszło. W pokoju zrobiło się niebiesko i chłodno. Iwi zwinęła się w kulkę."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_16",
+                  "kind": "tekst",
+                  "label": "Plansza 7",
+                  "text": "„Czy słońce poszło spać beze mnie?”"
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_08_1",
+                  "kind": "tekst",
+                  "label": "Plansza 8",
+                  "text": "Tosia westchnęła. Przyciągnęła czerwony koc w kropki i przykryła obie."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_18",
+                  "kind": "tekst",
+                  "label": "Plansza 8",
+                  "text": "„Tylko dzisiaj”, mruknęła."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_19",
+                  "kind": "tekst",
+                  "label": "Plansza 8",
+                  "text": "Iwi nie słyszała. Już spała."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_09_1",
+                  "kind": "tekst",
+                  "label": "Plansza 9",
+                  "text": "W ciemności spod koca wystawał biały pasek."
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_21",
+                  "kind": "tekst",
+                  "label": "Plansza 9",
+                  "text": "„Tu jesteś, Tosiu!”"
+                },
+                {
+                  "id": "tosia_film_promyk:pdf_x_22",
+                  "kind": "tekst",
+                  "label": "Plansza 9",
+                  "text": "Na końcu PDF: strona o prawdziwej Tosi (wzór z serii) i linki do książeczek."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tosia_gratis_zlosc",
+      "kind": "short",
+      "badge": "Gratis · PDF",
+      "menuLabel": "Gratis (PDF): Kotka Tosia i wielka złość",
+      "title": "Kotka Tosia i wielka złość",
+      "subtitle": "Krótka darmowa bajka o emocjach",
+      "meta": {
+        "Format": "Darmowa bajka PDF"
+      },
+      "notes": [
+        "Wersja 3, 2026-12-27, Claude Code, po dwóch audytach GPT (`audyty/wyniki/`). Osobna seria historyjek (nie wyszukiwanka). Temat: złość. Czeka na Wojtka."
+      ],
+      "spreads": [
+        {
+          "id": "tosia_gratis_zlosc:p_01",
+          "heading": "Strona 1",
+          "pages": [
+            {
+              "page": 1,
+              "type": "tekst",
+              "title": "Strona 1",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p01:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Tosia budowała wieżę."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p01:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Klocek na klocku. Jeszcze jeden. I jeszcze."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p01:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Najwyższa na świecie”, powiedziała. „I tylko moja”."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_02",
+          "heading": "Strona 2",
+          "pages": [
+            {
+              "page": 2,
+              "type": "tekst",
+              "title": "Strona 2",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p02:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Obok bawiła się Iwi, mała kotka w łatki."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p02:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Podeszła zobaczyć wieżę."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p02:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Machnęła ogonem."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p02:b4",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "BUM!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_03",
+          "heading": "Strona 3",
+          "pages": [
+            {
+              "page": 3,
+              "type": "tekst",
+              "title": "Strona 3",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p03:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Tosi zrobiło się gorąco."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p03:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Najpierw w łapkach. Potem w brzuszku."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p03:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "A potem aż po czubki uszu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_04",
+          "heading": "Strona 4",
+          "pages": [
+            {
+              "page": 4,
+              "type": "tekst",
+              "title": "Strona 4",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p04:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„NIE! NIE! NIE!”"
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p04:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Tosia kopnęła klocek. Ogon nastroszył się jak szczotka do butelek."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p04:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Iwi uciekła pod stół."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_05",
+          "heading": "Strona 5",
+          "pages": [
+            {
+              "page": 5,
+              "type": "tekst",
+              "title": "Strona 5",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p05:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Złość wcale nie chciała sobie pójść."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p05:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "A spod stołu patrzyły dwa wielkie, mokre oczy."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_06",
+          "heading": "Strona 6",
+          "pages": [
+            {
+              "page": 6,
+              "type": "tekst",
+              "title": "Strona 6",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p06:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Wtedy Tosia wpadła na pomysł."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p06:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Wdech nosem. Raz, dwa, trzy. „Mrrr”."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p06:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Nie pomogło."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p06:b4",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Jeszcze raz. „Mrrrrr”."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p06:b5",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Trochę lepiej."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p06:b6",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "I jeszcze raz. „Mrrrrrrrrr”."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p06:b7",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Złość jeszcze trochę została, ale ogon był już gładki."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_07",
+          "heading": "Strona 7",
+          "pages": [
+            {
+              "page": 7,
+              "type": "tekst",
+              "title": "Strona 7",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p07:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Tosia zajrzała pod stół."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p07:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Przestraszyłam cię”, powiedziała."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p07:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Iwi pociągnęła nosem. „Trochę. A ja nie chciałam. To mój ogon”."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p07:b4",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Chodź”, powiedziała Tosia. „Zbudujemy ją jeszcze raz”."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_08",
+          "heading": "Strona 8",
+          "pages": [
+            {
+              "page": 8,
+              "type": "tekst",
+              "title": "Strona 8",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p08:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Zbudowały wieżę razem. Jeszcze wyższą!"
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p08:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Nasza”, powiedziała Tosia."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p08:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Aż tu nagle... BUM!"
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p08:b4",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Tym razem to był ogon Tosi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:p_09",
+          "heading": "Strona 9",
+          "pages": [
+            {
+              "page": 9,
+              "type": "tekst",
+              "title": "Strona 9",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p09:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Tosi znowu zrobiło się gorąco w łapkach."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p09:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Otworzyła pyszczek, żeby krzyknąć..."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p09:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Mrrrrrrr”, zamruczała Iwi."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p09:b4",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Mrrrrrrr”, zamruczała Tosia."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p09:b5",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "I obie parsknęły śmiechem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:e_10",
+          "heading": "Strona dla rodzica: Mruczanka na złość",
+          "pages": [
+            {
+              "page": 10,
+              "type": "dodatek",
+              "title": "Strona dla rodzica: Mruczanka na złość",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:p10:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "1. Kucnij obok dziecka."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p10:b2",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "2. Razem wdech nosem: raz, dwa, trzy."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p10:b3",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "3. Razem długie „mrrrrrr” na wydechu."
+                },
+                {
+                  "id": "tosia_gratis_zlosc:p10:b4",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Czasem trzeba kilka razy. To normalne. Potem przytulcie się albo pozbierajcie klocki."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tosia_gratis_zlosc:e_11",
+          "heading": "Na końcu",
+          "pages": [
+            {
+              "page": 11,
+              "type": "dodatek",
+              "title": "Na końcu",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:e11:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "„Chcesz wiedzieć, co Tosia nabroiła następnym razem? Zobacz jej kolejne historie:” (linki, gdy książki będą w sprzedaży)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tosia_02_kocyk",
       "kind": "book",
-      "badge": "Draft · do oceny",
+      "badge": "Tom 2 · do oceny",
+      "menuLabel": "Tom 2: Kotka Tosia i zaginiony kocyk",
       "title": "Kotka Tosia i zaginiony kocyk",
       "subtitle": "Tom 2 · Bajka 4–7 lat",
       "meta": {
@@ -1139,7 +1916,8 @@ window.TOSIA_DRAFTS = {
     {
       "id": "tosia_03_odkurzasmok",
       "kind": "book",
-      "badge": "Draft · do oceny",
+      "badge": "Tom 3 · do oceny",
+      "menuLabel": "Tom 3: Kotka Tosia i Odkurzasmok",
       "title": "Kotka Tosia i Odkurzasmok",
       "subtitle": "Tom 3 · Bajka 4–7 lat",
       "meta": {
@@ -2303,7 +3081,8 @@ window.TOSIA_DRAFTS = {
     {
       "id": "tosia_04_spiaca",
       "kind": "book",
-      "badge": "Draft · do oceny",
+      "badge": "Tom 4 · do oceny",
+      "menuLabel": "Tom 4: Kotka Tosia wcale nie jest śpiąca",
       "title": "Kotka Tosia wcale nie jest śpiąca",
       "subtitle": "Tom 4 · Bajka 4–7 lat",
       "meta": {
@@ -3454,1725 +4233,6 @@ window.TOSIA_DRAFTS = {
                 },
                 {
                   "id": "tosia_04_spiaca:s38:b5",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Dziękujemy, że czytacie z nami!"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tosia_film_promyk",
-      "kind": "film",
-      "badge": "Scenariusz filmu · 60 s",
-      "title": "Film: Tosia i ostatni promyk",
-      "subtitle": "Animacja 60 s + darmowa bajka PDF",
-      "meta": {
-        "Format": "Film 60 s + darmowa bajka PDF"
-      },
-      "notes": [
-        "2026-12-24, Claude Code, zadanie `[05.30]`. Pomysł Wojtka: animacja z Gemini na social media jako zachęta do książek; historia nie idzie na KDP, będzie darmowym PDF.",
-        "Zimą słońca w domu jest akurat na jedną kotkę. Tosia uważa, że na nią.",
-        "Czy Wasz kot też pilnuje słonecznej plamy?"
-      ],
-      "spreads": [
-        {
-          "id": "tosia_film_promyk:sc_01",
-          "heading": "1. Moje słońce (0:00 – 0:07)",
-          "pages": [
-            {
-              "page": 1,
-              "type": "scena",
-              "title": "1. Moje słońce (0:00 – 0:07)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc01:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Na podłodze jeden ciepły kwadrat słońca, Tosia leży dokładnie w nim. Kwadrat zaczyna uciekać, a ona przybija go łapą i patrzy prosto w kamerę."
-                },
-                {
-                  "id": "tosia_film_promyk:sc01:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„To słońce jest MOJE.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_02",
-          "heading": "2. Pościg (0:07 – 0:14)",
-          "pages": [
-            {
-              "page": 2,
-              "type": "scena",
-              "title": "2. Pościg (0:07 – 0:14)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc02:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Słońce przesunęło się pod kanapę. Tosia czołga się za nim na brzuchu. Wstawać nie zamierza."
-                },
-                {
-                  "id": "tosia_film_promyk:sc02:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„Stój!”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_03",
-          "heading": "3. Wpada Iwi (0:14 – 0:23)",
-          "pages": [
-            {
-              "page": 3,
-              "type": "scena",
-              "title": "3. Wpada Iwi (0:14 – 0:23)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc03:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Iwi rozkłada się na środku słońca łapami do góry. Tosia myśli sekundę, popycha kłębek, Iwi gna za nim. Słońce znowu jest Tosi."
-                },
-                {
-                  "id": "tosia_film_promyk:sc03:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„Czy słońce to naleśnik?” potem „Patrz, Iwi, kłębek!”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_04",
-          "heading": "4. Plan z lusterkiem (0:23 – 0:30)",
-          "pages": [
-            {
-              "page": 4,
-              "type": "scena",
-              "title": "4. Plan z lusterkiem (0:23 – 0:30)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc04:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Słońce prawie zaszło. Tosia łapie ostatni promyk w lusterko i kieruje go prosto na swoją poduszkę."
-                },
-                {
-                  "id": "tosia_film_promyk:sc04:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„Plan genialny.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_05",
-          "heading": "5. Prawie genialny (0:30 – 0:37)",
-          "pages": [
-            {
-              "page": 5,
-              "type": "scena",
-              "title": "5. Prawie genialny (0:30 – 0:37)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc05:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Iwi wraca i poluje na kropkę światła. Lecą poduszki, kłębek i cały plan. Nic się nie tłucze."
-                },
-                {
-                  "id": "tosia_film_promyk:sc05:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„…prawie.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_06",
-          "heading": "6. Czerwony koc (0:37 – 0:47)",
-          "pages": [
-            {
-              "page": 6,
-              "type": "scena",
-              "title": "6. Czerwony koc (0:37 – 0:47)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc06:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Zmrok, zimno. Iwi drży zwinięta w kulkę. Tosia wzdycha, przyciąga koc i przykrywa obie. Udaje, że ją to drażni."
-                },
-                {
-                  "id": "tosia_film_promyk:sc06:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„Czy słońce poszło spać beze mnie?” potem „No dobrze. Tylko dzisiaj.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_07",
-          "heading": "7. Pasek zdradza (0:47 – 0:55)",
-          "pages": [
-            {
-              "page": 7,
-              "type": "scena",
-              "title": "7. Pasek zdradza (0:47 – 0:55)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc07:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "Noc, spod koca świeci tylko biały pasek. Wchodzą kapcie (same nogi), zapala się lampka. Tosia naciąga koc na pasek."
-                },
-                {
-                  "id": "tosia_film_promyk:sc07:b2",
-                  "kind": "napis",
-                  "label": "Napis na ekranie",
-                  "text": "„Tu jesteś, Tosiu!”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:sc_08",
-          "heading": "Plansza końcowa (0:55 – 1:00)",
-          "pages": [
-            {
-              "page": 8,
-              "type": "scena",
-              "title": "Plansza końcowa (0:55 – 1:00)",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:sc08:b1",
-                  "kind": "opis",
-                  "label": "Akcja / obraz",
-                  "text": "„Tosia. Kotka, którą zdradza biały pasek.” / Bajka PDF za darmo i książeczki: krótki adres na naszej stronie."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_film_promyk:pdf_all",
-          "heading": "Tekst darmowej bajki (PDF)",
-          "pages": [
-            {
-              "page": 9,
-              "type": "tekst",
-              "title": "Tekst bajki do PDF",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_film_promyk:pdf_01_1",
-                  "kind": "tekst",
-                  "label": "Plansza 1",
-                  "text": "Zimą słońca jest mało. Tego popołudnia w całym domu został tylko jeden ciepły kwadrat. Leżała na nim Tosia."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_02",
-                  "kind": "tekst",
-                  "label": "Plansza 1",
-                  "text": "„To słońce”, powiedziała, „jest moje”."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_02_1",
-                  "kind": "tekst",
-                  "label": "Plansza 2",
-                  "text": "Kwadrat ruszył w stronę kanapy. Tosia przycisnęła go łapą."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_04",
-                  "kind": "tekst",
-                  "label": "Plansza 2",
-                  "text": "„Stój!”"
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_05",
-                  "kind": "tekst",
-                  "label": "Plansza 2",
-                  "text": "Nie posłuchał."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_03_1",
-                  "kind": "tekst",
-                  "label": "Plansza 3",
-                  "text": "Czołgała się za nim przez cały pokój. Wstawać nie zamierzała."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_04_1",
-                  "kind": "tekst",
-                  "label": "Plansza 4",
-                  "text": "Wtedy w sam środek słońca wturlała się Iwi, łapami do góry."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_08",
-                  "kind": "tekst",
-                  "label": "Plansza 4",
-                  "text": "„Czy słońce to naleśnik?”, zapytała."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_09",
-                  "kind": "tekst",
-                  "label": "Plansza 4",
-                  "text": "Tosia popchnęła kłębek. „Patrz, Iwi, ucieka!”"
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_10",
-                  "kind": "tekst",
-                  "label": "Plansza 4",
-                  "text": "I Iwi pognała."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_05_1",
-                  "kind": "tekst",
-                  "label": "Plansza 5",
-                  "text": "Słońce też uciekało. Tosia miała plan. Bardzo dobry plan. Z lusterkiem."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_12",
-                  "kind": "tekst",
-                  "label": "Plansza 5",
-                  "text": "Złapała ostatni promyk i posłała go prosto na swoją poduszkę."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_06_1",
-                  "kind": "tekst",
-                  "label": "Plansza 6",
-                  "text": "O jednym zapomniała: Iwi uwielbia uciekające kropki."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_14",
-                  "kind": "tekst",
-                  "label": "Plansza 6",
-                  "text": "Poleciały poduszki, poleciał kłębek, poleciał plan."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_07_1",
-                  "kind": "tekst",
-                  "label": "Plansza 7",
-                  "text": "Słońce zaszło. W pokoju zrobiło się niebiesko i chłodno. Iwi zwinęła się w kulkę."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_16",
-                  "kind": "tekst",
-                  "label": "Plansza 7",
-                  "text": "„Czy słońce poszło spać beze mnie?”"
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_08_1",
-                  "kind": "tekst",
-                  "label": "Plansza 8",
-                  "text": "Tosia westchnęła. Przyciągnęła czerwony koc w kropki i przykryła obie."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_18",
-                  "kind": "tekst",
-                  "label": "Plansza 8",
-                  "text": "„Tylko dzisiaj”, mruknęła."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_19",
-                  "kind": "tekst",
-                  "label": "Plansza 8",
-                  "text": "Iwi nie słyszała. Już spała."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_09_1",
-                  "kind": "tekst",
-                  "label": "Plansza 9",
-                  "text": "W ciemności spod koca wystawał biały pasek."
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_21",
-                  "kind": "tekst",
-                  "label": "Plansza 9",
-                  "text": "„Tu jesteś, Tosiu!”"
-                },
-                {
-                  "id": "tosia_film_promyk:pdf_x_22",
-                  "kind": "tekst",
-                  "label": "Plansza 9",
-                  "text": "Na końcu PDF: strona o prawdziwej Tosi (wzór z serii) i linki do książeczek."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tosia_gratis_zlosc",
-      "kind": "short",
-      "badge": "Darmowa bajka PDF",
-      "title": "Kotka Tosia i wielka złość",
-      "subtitle": "Krótka historyjka o emocjach",
-      "meta": {
-        "Format": "Darmowa bajka PDF"
-      },
-      "notes": [
-        "Wersja 3, 2026-12-27, Claude Code, po dwóch audytach GPT (`audyty/wyniki/`). Osobna seria historyjek (nie wyszukiwanka). Temat: złość. Czeka na Wojtka."
-      ],
-      "spreads": [
-        {
-          "id": "tosia_gratis_zlosc:p_01",
-          "heading": "Strona 1",
-          "pages": [
-            {
-              "page": 1,
-              "type": "tekst",
-              "title": "Strona 1",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p01:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia budowała wieżę."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p01:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Klocek na klocku. Jeszcze jeden. I jeszcze."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p01:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Najwyższa na świecie”, powiedziała. „I tylko moja”."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_02",
-          "heading": "Strona 2",
-          "pages": [
-            {
-              "page": 2,
-              "type": "tekst",
-              "title": "Strona 2",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p02:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Obok bawiła się Iwi, mała kotka w łatki."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p02:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Podeszła zobaczyć wieżę."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p02:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Machnęła ogonem."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p02:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "BUM!"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_03",
-          "heading": "Strona 3",
-          "pages": [
-            {
-              "page": 3,
-              "type": "tekst",
-              "title": "Strona 3",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p03:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosi zrobiło się gorąco."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p03:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Najpierw w łapkach. Potem w brzuszku."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p03:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "A potem aż po czubki uszu."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_04",
-          "heading": "Strona 4",
-          "pages": [
-            {
-              "page": 4,
-              "type": "tekst",
-              "title": "Strona 4",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p04:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„NIE! NIE! NIE!”"
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p04:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia kopnęła klocek. Ogon nastroszył się jak szczotka do butelek."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p04:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Iwi uciekła pod stół."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_05",
-          "heading": "Strona 5",
-          "pages": [
-            {
-              "page": 5,
-              "type": "tekst",
-              "title": "Strona 5",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p05:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Złość wcale nie chciała sobie pójść."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p05:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "A spod stołu patrzyły dwa wielkie, mokre oczy."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_06",
-          "heading": "Strona 6",
-          "pages": [
-            {
-              "page": 6,
-              "type": "tekst",
-              "title": "Strona 6",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p06:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Wtedy Tosia wpadła na pomysł."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p06:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Wdech nosem. Raz, dwa, trzy. „Mrrr”."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p06:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Nie pomogło."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p06:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Jeszcze raz. „Mrrrrr”."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p06:b5",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Trochę lepiej."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p06:b6",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "I jeszcze raz. „Mrrrrrrrrr”."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p06:b7",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Złość jeszcze trochę została, ale ogon był już gładki."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_07",
-          "heading": "Strona 7",
-          "pages": [
-            {
-              "page": 7,
-              "type": "tekst",
-              "title": "Strona 7",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p07:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia zajrzała pod stół."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p07:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Przestraszyłam cię”, powiedziała."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p07:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Iwi pociągnęła nosem. „Trochę. A ja nie chciałam. To mój ogon”."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p07:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Chodź”, powiedziała Tosia. „Zbudujemy ją jeszcze raz”."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_08",
-          "heading": "Strona 8",
-          "pages": [
-            {
-              "page": 8,
-              "type": "tekst",
-              "title": "Strona 8",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p08:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Zbudowały wieżę razem. Jeszcze wyższą!"
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p08:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Nasza”, powiedziała Tosia."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p08:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Aż tu nagle... BUM!"
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p08:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tym razem to był ogon Tosi."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:p_09",
-          "heading": "Strona 9",
-          "pages": [
-            {
-              "page": 9,
-              "type": "tekst",
-              "title": "Strona 9",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p09:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosi znowu zrobiło się gorąco w łapkach."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p09:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Otworzyła pyszczek, żeby krzyknąć..."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p09:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Mrrrrrrr”, zamruczała Iwi."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p09:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Mrrrrrrr”, zamruczała Tosia."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p09:b5",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "I obie parsknęły śmiechem."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:e_10",
-          "heading": "Strona dla rodzica: Mruczanka na złość",
-          "pages": [
-            {
-              "page": 10,
-              "type": "dodatek",
-              "title": "Strona dla rodzica: Mruczanka na złość",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:p10:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "1. Kucnij obok dziecka."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p10:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "2. Razem wdech nosem: raz, dwa, trzy."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p10:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "3. Razem długie „mrrrrrr” na wydechu."
-                },
-                {
-                  "id": "tosia_gratis_zlosc:p10:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Czasem trzeba kilka razy. To normalne. Potem przytulcie się albo pozbierajcie klocki."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_gratis_zlosc:e_11",
-          "heading": "Na końcu",
-          "pages": [
-            {
-              "page": 11,
-              "type": "dodatek",
-              "title": "Na końcu",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_gratis_zlosc:e11:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "„Chcesz wiedzieć, co Tosia nabroiła następnym razem? Zobacz jej kolejne historie:” (linki, gdy książki będą w sprzedaży)."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tosia_01_schowac",
-      "kind": "book",
-      "badge": "Tom 1 · referencja",
-      "title": "Kotka Tosia, która nie umiała się schować",
-      "subtitle": "Tom 1 · Bajka 3–5 lat (tekst PL)",
-      "meta": {
-        "Tytul": "Kotka Tosia, która nie umiała się schować",
-        "Podtytul": "Bajka na dobranoc o przyjaźni i byciu sobą dla dzieci w wieku 3–5 lat",
-        "Autor": "Dziobi Kids",
-        "Wydawca": "DziobiStudio",
-        "Format": "paperback 6 × 9 cali, premium color, spad, 38 stron"
-      },
-      "notes": [
-        "Jedyne źródło tekstu książki. Zmiany tekstu robi się tylko tutaj, potem `pipelines/build_ksiazka.py` składa PDF.",
-        "Pola: `Naglowek`, `Tekst` (jeden akapit na linię), `Podpowiedz`, `Pytanie`, `Uwaga`, `Podpis`, `Linia`."
-      ],
-      "spreads": [
-        {
-          "id": "tosia_01_schowac:page_01",
-          "heading": "s. 1 · Strona tytułowa",
-          "pages": [
-            {
-              "page": 1,
-              "type": "tytul",
-              "title": "Strona tytułowa",
-              "image": "scene_01_meet_tosia",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_02",
-          "heading": "s. 2 · Strona redakcyjna",
-          "pages": [
-            {
-              "page": 2,
-              "type": "redakcyjna",
-              "title": "Strona redakcyjna",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s02:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "© 2026 DziobiStudio. Wszelkie prawa zastrzeżone."
-                },
-                {
-                  "id": "tosia_01_schowac:s02:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Żadnej części tej książki nie wolno kopiować ani rozpowszechniać bez pisemnej zgody wydawcy, z wyjątkiem krótkich cytatów w recenzjach."
-                },
-                {
-                  "id": "tosia_01_schowac:s02:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Postacie i wydarzenia są wymyślone. Tosia ma swój pierwowzór, prawdziwą czarno-białą kotkę."
-                },
-                {
-                  "id": "tosia_01_schowac:s02:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Wydanie pierwsze, 2026."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_03",
-          "heading": "s. 3 · Ta książka należy do",
-          "pages": [
-            {
-              "page": 3,
-              "type": "wlasnosc",
-              "title": "Ta książka należy do",
-              "image": "scene_13_goodnight",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s03:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Ta książka należy do"
-                },
-                {
-                  "id": "tosia_01_schowac:s03:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Miłego czytania!"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_04_05",
-          "heading": "s. 4–5 · Poznajcie Tosię",
-          "pages": [
-            {
-              "page": 4,
-              "type": "tekst",
-              "title": "Poznajcie Tosię",
-              "image": "scene_01_meet_tosia",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s04:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia była czarno-białą, puchatą kotką. Miała wielki ogon i jeden biały paseczek, który biegł prosto w górę, przez sam środek czoła."
-                },
-                {
-                  "id": "tosia_01_schowac:s04:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Mieszkała w małym ogródku. Miała tam nagrzany słońcem schodek, czerwony kocyk w białe kropki i najlepszych przyjaciół, o jakich kot może marzyć."
-                }
-              ]
-            },
-            {
-              "page": 5,
-              "type": "obraz",
-              "title": "Poznajcie Tosię",
-              "image": "scene_01_meet_tosia",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_06_07",
-          "heading": "s. 6–7 · Zabawa w chowanego",
-          "pages": [
-            {
-              "page": 6,
-              "type": "tekst",
-              "title": "Zabawa w chowanego",
-              "image": "scene_02_the_game",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s06:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Co rano przyjaciele z ogródka bawili się w chowanego."
-                },
-                {
-                  "id": "tosia_01_schowac:s06:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Okruszek, mała szara myszka, zakrywał łapkami oczy i liczył:"
-                },
-                {
-                  "id": "tosia_01_schowac:s06:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Raz… dwa… trzy…"
-                },
-                {
-                  "id": "tosia_01_schowac:s06:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Biedronka Kropka – fru! – i już jej nie było. Króliczek Kicek – kic, kic! – i tyle go widzieli."
-                },
-                {
-                  "id": "tosia_01_schowac:s06:b5",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "A Tosia na paluszkach poszła szukać najlepszej kryjówki na świecie."
-                }
-              ]
-            },
-            {
-              "page": 7,
-              "type": "obraz",
-              "title": "Zabawa w chowanego",
-              "image": "scene_02_the_game",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_08_09",
-          "heading": "s. 8–9 · Za konewką",
-          "pages": [
-            {
-              "page": 8,
-              "type": "tekst",
-              "title": "Za konewką",
-              "image": "scene_03_watering_can",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s08:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia wcisnęła się za konewkę. Schowała ogon. Schowała białe łapki. I ani drgnęła."
-                },
-                {
-                  "id": "tosia_01_schowac:s08:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Mam cię, Tosiu! – zawołał Okruszek."
-                },
-                {
-                  "id": "tosia_01_schowac:s08:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Skąd wiedziałeś? – szepnęła Tosia."
-                },
-                {
-                  "id": "tosia_01_schowac:s08:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Okruszek pokazał łapką. Znad konewki wystawał mały biały paseczek."
-                }
-              ]
-            },
-            {
-              "page": 9,
-              "type": "obraz",
-              "title": "Za konewką",
-              "image": "scene_03_watering_can",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_10_11",
-          "heading": "s. 10–11 · Listek",
-          "pages": [
-            {
-              "page": 10,
-              "type": "tekst",
-              "title": "Listek",
-              "image": "scene_04_the_leaf",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s10:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Następnego dnia Tosia spróbowała jeszcze raz. Tym razem zakryła paseczek wielkim zielonym liściem."
-                },
-                {
-                  "id": "tosia_01_schowac:s10:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Fiuuu! Dmuchnął wietrzyk i liść odfrunął."
-                },
-                {
-                  "id": "tosia_01_schowac:s10:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Mam cię, Tosiu! – zachichotała Kropka i usiadła jej na samym czubku nosa."
-                }
-              ]
-            },
-            {
-              "page": 11,
-              "type": "obraz",
-              "title": "Listek",
-              "image": "scene_04_the_leaf",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_12_13",
-          "heading": "s. 12–13 · Wszyscy, tylko nie ja",
-          "pages": [
-            {
-              "page": 12,
-              "type": "tekst",
-              "title": "Wszyscy, tylko nie ja",
-              "image": "scene_05_alone_on_the_wall",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s12:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Okruszek umiał schować się w doniczce. Kropka pod listkiem. Kicek w wysokiej trawie."
-                },
-                {
-                  "id": "tosia_01_schowac:s12:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Wszyscy umieją się chować – westchnęła Tosia. – Wszyscy, tylko nie ja."
-                },
-                {
-                  "id": "tosia_01_schowac:s12:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Usiadła na murku i patrzyła, jak słońce powoli zachodzi."
-                }
-              ]
-            },
-            {
-              "page": 13,
-              "type": "obraz",
-              "title": "Wszyscy, tylko nie ja",
-              "image": "scene_05_alone_on_the_wall",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_14_15",
-          "heading": "s. 14–15 · Czas do domu",
-          "pages": [
-            {
-              "page": 14,
-              "type": "tekst",
-              "title": "Czas do domu",
-              "image": "scene_06_time_to_go_home",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s14:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Niebo zrobiło się pomarańczowe, a potem różowe."
-                },
-                {
-                  "id": "tosia_01_schowac:s14:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Czas do domu! – zawołała mama Królikowa."
-                },
-                {
-                  "id": "tosia_01_schowac:s14:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Okruszek pomknął do swojej norki. Kropka poleciała na swój listek."
-                },
-                {
-                  "id": "tosia_01_schowac:s14:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "A mały Kicek wciąż siedział w wysokiej trawie. Schował się tak dobrze, że nic nie usłyszał."
-                }
-              ]
-            },
-            {
-              "page": 15,
-              "type": "obraz",
-              "title": "Czas do domu",
-              "image": "scene_06_time_to_go_home",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_16_17",
-          "heading": "s. 16–17 · Sam w wysokiej trawie",
-          "pages": [
-            {
-              "page": 16,
-              "type": "tekst",
-              "title": "Sam w wysokiej trawie",
-              "image": "scene_07_lost_in_the_grass",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s16:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Potem słońce zaszło. Wysoka trawa zrobiła się ciemna i szumiała jak wielki las."
-                },
-                {
-                  "id": "tosia_01_schowac:s16:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Kicek nie widział ścieżki. Nie widział swojego domku."
-                },
-                {
-                  "id": "tosia_01_schowac:s16:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Mamusiu? – szepnął."
-                }
-              ]
-            },
-            {
-              "page": 17,
-              "type": "obraz",
-              "title": "Sam w wysokiej trawie",
-              "image": "scene_07_lost_in_the_grass",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_18_19",
-          "heading": "s. 18–19 · Tosia nadstawia uszu",
-          "pages": [
-            {
-              "page": 18,
-              "type": "tekst",
-              "title": "Tosia nadstawia uszu",
-              "image": "scene_08_tosia_listens",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s18:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia nadstawiła uszu. Gdzieś w ogródku ktoś cieniutkim, drżącym głosikiem wołał mamę."
-                },
-                {
-                  "id": "tosia_01_schowac:s18:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Poszła więc w ciemność. Wszystko było granatowe, szare i czarne."
-                },
-                {
-                  "id": "tosia_01_schowac:s18:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Wszystko oprócz jednego małego, białego paseczka."
-                }
-              ]
-            },
-            {
-              "page": 19,
-              "type": "obraz",
-              "title": "Tosia nadstawia uszu",
-              "image": "scene_08_tosia_listens",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_20_21",
-          "heading": "s. 20–21 · Białe światełko",
-          "pages": [
-            {
-              "page": 20,
-              "type": "tekst",
-              "title": "Białe światełko",
-              "image": "scene_09_clover_sees_the_stripe",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s20:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Widzę coś białego – szepnął Kicek. – Jakieś światełko!"
-                },
-                {
-                  "id": "tosia_01_schowac:s20:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– To tylko ja, Tosia – powiedziała cicho. – Jestem przy tobie."
-                },
-                {
-                  "id": "tosia_01_schowac:s20:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Kicek podszedł bliżej. Otarł łzy i wreszcie się uśmiechnął."
-                },
-                {
-                  "id": "tosia_01_schowac:s20:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Twój paseczek widać z daleka!"
-                }
-              ]
-            },
-            {
-              "page": 21,
-              "type": "obraz",
-              "title": "Białe światełko",
-              "image": "scene_09_clover_sees_the_stripe",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_22_23",
-          "heading": "s. 22–23 · Za paseczkiem",
-          "pages": [
-            {
-              "page": 22,
-              "type": "tekst",
-              "title": "Za paseczkiem",
-              "image": "scene_10_follow_my_stripe",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s22:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Trzymaj się mojego ogona – powiedziała Tosia. – I patrz na paseczek."
-                },
-                {
-                  "id": "tosia_01_schowac:s22:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Kroczek po kroczku szli przez ogródek. Okruszek zobaczył z okienka biały paseczek i przybiegł pomóc. Kropka leciała tuż nad nimi."
-                },
-                {
-                  "id": "tosia_01_schowac:s22:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "I tak, jeden za drugim, dotarli za paseczkiem aż pod sam domek Kicka."
-                }
-              ]
-            },
-            {
-              "page": 23,
-              "type": "obraz",
-              "title": "Za paseczkiem",
-              "image": "scene_10_follow_my_stripe",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_24_25",
-          "heading": "s. 24–25 · Nareszcie w domu",
-          "pages": [
-            {
-              "page": 24,
-              "type": "tekst",
-              "title": "Nareszcie w domu",
-              "image": "scene_11_found_you",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s24:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Kicku! – Mama Królikowa przytuliła go z całych sił. – Dziękuję ci, Tosiu."
-                },
-                {
-                  "id": "tosia_01_schowac:s24:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia popatrzyła na swoje łapki."
-                },
-                {
-                  "id": "tosia_01_schowac:s24:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Przepraszam – powiedziała. – Ja w ogóle nie umiem się chować."
-                },
-                {
-                  "id": "tosia_01_schowac:s24:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Niektóre koty świetnie się chowają, kochanie – uśmiechnęła się mama Królikowa. – A ciebie zawsze można znaleźć. Każdy chciałby mieć taką przyjaciółkę."
-                }
-              ]
-            },
-            {
-              "page": 25,
-              "type": "obraz",
-              "title": "Nareszcie w domu",
-              "image": "scene_11_found_you",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_26_27",
-          "heading": "s. 26–27 · Pod gwiazdami",
-          "pages": [
-            {
-              "page": 26,
-              "type": "tekst",
-              "title": "Pod gwiazdami",
-              "image": "scene_12_walking_home",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s26:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia wracała do domu pod niebem pełnym gwiazd i myślała o swoim białym paseczku."
-                },
-                {
-                  "id": "tosia_01_schowac:s26:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Uśmiechnęła się, odrobinę dumna z siebie."
-                },
-                {
-                  "id": "tosia_01_schowac:s26:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Lubię swój paseczek – szepnęła."
-                }
-              ]
-            },
-            {
-              "page": 27,
-              "type": "obraz",
-              "title": "Pod gwiazdami",
-              "image": "scene_12_walking_home",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:spread_28_29",
-          "heading": "s. 28–29 · Dobranoc, Tosiu",
-          "pages": [
-            {
-              "page": 28,
-              "type": "tekst",
-              "title": "Dobranoc, Tosiu",
-              "image": "scene_13_goodnight",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s28:b1",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia zwinęła się w kłębek na czerwonym kocyku i przykryła nos ogonem."
-                },
-                {
-                  "id": "tosia_01_schowac:s28:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Cichutko grał świerszcz. Okruszek, Kropka i Kicek smacznie spali."
-                },
-                {
-                  "id": "tosia_01_schowac:s28:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "– Dobranoc, Tosiu – szepnął ogródek. – Zawsze cię znajdziemy."
-                }
-              ]
-            },
-            {
-              "page": 29,
-              "type": "obraz",
-              "title": "Dobranoc, Tosiu",
-              "image": "scene_13_goodnight",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_30",
-          "heading": "s. 30 · Jeszcze jedna zabawa",
-          "pages": [
-            {
-              "page": 30,
-              "type": "zagadka",
-              "title": "Jeszcze jedna zabawa",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s30:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Jeszcze jedna zabawa!"
-                },
-                {
-                  "id": "tosia_01_schowac:s30:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia schowała się w ogródku."
-                },
-                {
-                  "id": "tosia_01_schowac:s30:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Czy umiesz ją znaleźć?"
-                },
-                {
-                  "id": "tosia_01_schowac:s30:b4",
-                  "kind": "podpowiedz",
-                  "label": "Podpowiedz",
-                  "text": "Wypatruj białego paseczka."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_31",
-          "heading": "s. 31 · Gdzie jest Tosia",
-          "pages": [
-            {
-              "page": 31,
-              "type": "zagadka_obraz",
-              "title": "Gdzie jest Tosia",
-              "image": "scene_14_find_tosia",
-              "blocks": []
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_32",
-          "heading": "s. 32 · Tu jest Tosia",
-          "pages": [
-            {
-              "page": 32,
-              "type": "odpowiedz",
-              "title": "Tu jest Tosia",
-              "image": "scene_14_find_tosia",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s32:b1",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "Tu jest!"
-                },
-                {
-                  "id": "tosia_01_schowac:s32:b2",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "Mam cię, Tosiu!"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_33",
-          "heading": "s. 33 · Porozmawiajcie",
-          "pages": [
-            {
-              "page": 33,
-              "type": "rozmowa",
-              "title": "Porozmawiajcie",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s33:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Porozmawiajcie"
-                },
-                {
-                  "id": "tosia_01_schowac:s33:b2",
-                  "kind": "pytanie",
-                  "label": "Pytanie",
-                  "text": "Kto pomógł Kickowi wrócić do domu?"
-                },
-                {
-                  "id": "tosia_01_schowac:s33:b3",
-                  "kind": "pytanie",
-                  "label": "Pytanie",
-                  "text": "Po czym łatwo rozpoznać Ciebie? Może po chichocie, ulubionej bluzie albo piegach na nosie?"
-                },
-                {
-                  "id": "tosia_01_schowac:s33:b4",
-                  "kind": "pytanie",
-                  "label": "Pytanie",
-                  "text": "Kogo najbardziej lubisz szukać, gdy bawisz się w chowanego?"
-                },
-                {
-                  "id": "tosia_01_schowac:s33:b5",
-                  "kind": "uwaga",
-                  "label": "Uwaga",
-                  "text": "Słówko do dorosłych: wiele maluchów szybko zauważa, że czymś różni się od innych dzieci. Ta bajka to dobra okazja, żeby o tym spokojnie porozmawiać, przed snem albo kiedy tylko chcecie."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_34",
-          "heading": "s. 34 · Prawdziwa Tosia",
-          "pages": [
-            {
-              "page": 34,
-              "type": "prawdziwa",
-              "title": "Prawdziwa Tosia",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s34:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Poznajcie prawdziwą Tosię"
-                },
-                {
-                  "id": "tosia_01_schowac:s34:b2",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "Tosia"
-                },
-                {
-                  "id": "tosia_01_schowac:s34:b3",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "jej czerwony kocyk"
-                },
-                {
-                  "id": "tosia_01_schowac:s34:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Tosia istnieje naprawdę. Ma biały paseczek na czole i bardzo łatwo ją znaleźć."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_35",
-          "heading": "s. 35 · Dyplom",
-          "pages": [
-            {
-              "page": 35,
-              "type": "dyplom",
-              "title": "Dyplom",
-              "image": "cover_art_B",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s35:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "DYPLOM"
-                },
-                {
-                  "id": "tosia_01_schowac:s35:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "za znalezienie kotki Tosi"
-                },
-                {
-                  "id": "tosia_01_schowac:s35:b3",
-                  "kind": "linia",
-                  "label": "Linia",
-                  "text": "dla:"
-                },
-                {
-                  "id": "tosia_01_schowac:s35:b4",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Brawo za bystre oczy!"
-                },
-                {
-                  "id": "tosia_01_schowac:s35:b5",
-                  "kind": "linia",
-                  "label": "Linia",
-                  "text": "data:"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_36",
-          "heading": "s. 36 · Więcej szukania",
-          "pages": [
-            {
-              "page": 36,
-              "type": "reklama",
-              "title": "Więcej szukania",
-              "image": "okładka „Dinozaury. Wyszukiwanka z Tosią”",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s36:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Jeszcze więcej szukania!"
-                },
-                {
-                  "id": "tosia_01_schowac:s36:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "W każdej z 15 krain książki „Dinozaury. Wyszukiwanka z Tosią” czekają dinozaur, trzy skarby i sprytnie schowana Tosia."
-                },
-                {
-                  "id": "tosia_01_schowac:s36:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "To tylko jedna z wypraw Tosi, będzie ich więcej."
-                },
-                {
-                  "id": "tosia_01_schowac:s36:b4",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "Zeskanujcie kod i zagrajcie na telefonie"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_37",
-          "heading": "s. 37 · Zajrzyjcie do dinozaurów",
-          "pages": [
-            {
-              "page": 37,
-              "type": "reklama_obraz",
-              "title": "Zajrzyjcie do dinozaurów",
-              "image": "dwie rozkładówki z dinozaurów (s. 4–5 i 8–9)",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s37:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Widzicie Tosię?"
-                },
-                {
-                  "id": "tosia_01_schowac:s37:b2",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "Tak wyglądają dwie z piętnastu krain."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "tosia_01_schowac:page_38",
-          "heading": "s. 38 · Opinia",
-          "pages": [
-            {
-              "page": 38,
-              "type": "opinia",
-              "title": "Opinia",
-              "image": "",
-              "blocks": [
-                {
-                  "id": "tosia_01_schowac:s38:b1",
-                  "kind": "naglowek",
-                  "label": "Naglowek",
-                  "text": "Podobała Wam się Tosia?"
-                },
-                {
-                  "id": "tosia_01_schowac:s38:b2",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Napiszcie nam na Amazonie szczerą ocenę: gwiazdki i kilka zdań. Dzięki niej poprawimy następne wydania, a inni rodzice łatwiej wybiorą. Krytyczne uwagi też są cenne."
-                },
-                {
-                  "id": "tosia_01_schowac:s38:b3",
-                  "kind": "tekst",
-                  "label": "Tekst",
-                  "text": "Możecie dodać, co spodobało się dziecku, czego zabrakło i komu polecicie tę bajkę."
-                },
-                {
-                  "id": "tosia_01_schowac:s38:b4",
-                  "kind": "podpis",
-                  "label": "Podpis",
-                  "text": "Zeskanujcie kod telefonem"
-                },
-                {
-                  "id": "tosia_01_schowac:s38:b5",
                   "kind": "tekst",
                   "label": "Tekst",
                   "text": "Dziękujemy, że czytacie z nami!"
