@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Dziobi Kids • Przegląd draftów (PL)</title>
+  <link rel="stylesheet" href="./app.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <strong>Tosia</strong> <small>Drafty PL</small>
+    </div>
+    <select id="bookSelect" aria-label="Wybierz książkę lub scenariusz"></select>
+    <div class="topbar-actions">
+      <button id="filterBtn" class="btn ghost" type="button" title="Pokaż wszystkie albo tylko z uwagami">
+        Uwagi: <span id="noteCount">0</span>
+      </button>
+      <button id="exportBtn" class="btn primary" type="button">Wyślij uwagi</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro-card" id="introCard">
+      <div class="intro-row">
+        <span class="badge" id="itemBadge"></span>
+        <span class="meta-line" id="itemSubtitle"></span>
+      </div>
+      <h1 id="itemTitle"></h1>
+      <div id="itemNotes" class="notes-list"></div>
+      <div class="tip">
+        Dotknij dowolnego zdania lub opisu ilustracji, żeby przypiąć uwagę. Wszystko zapisuje się od razu na tym urządzeniu.
+      </div>
+      <div class="decision-bar" aria-label="Ocena całości">
+        <span class="decision-label">Ocena całości:</span>
+        <button class="chip" data-verdict="ok" type="button">Super, do ilustracji</button>
+        <button class="chip" data-verdict="fix" type="button">Do poprawy</button>
+        <button class="chip" data-verdict="hold" type="button">Wstrzymać</button>
+        <button class="chip subtle" id="overallNoteBtn" type="button">+ Uwaga ogólna</button>
+      </div>
+      <div id="overallNoteBox" class="overall-box" hidden></div>
+    </section>
+
+    <div id="spreadList" class="spread-list" aria-live="polite"></div>
+    <div id="emptyFilter" class="empty-state" hidden>
+      <p>Brak stron z uwagami w tej pozycji.</p>
+      <button class="btn ghost" id="showAllBtn" type="button">Pokaż wszystkie strony</button>
+    </div>
+  </main>
+
+  <footer class="bottom-meta">
+    <span>Wersja PL (przed tłumaczeniem na EN)</span>
+    <span id="genInfo"></span>
+  </footer>
+
+  <!-- Panel dodawania / edycji uwagi (drawer od dołu na tablecie/telefonie) -->
+  <div id="composerBackdrop" class="backdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="composerTitle">
+      <div class="sheet-head">
+        <h2 id="composerTitle">Dodaj uwagę</h2>
+        <button class="icon-btn" id="closeComposer" type="button" aria-label="Zamknij">✕</button>
+      </div>
+      <blockquote id="composerQuote" class="quote-preview"></blockquote>
+      <div class="tags" id="tagPicker" role="group" aria-label="Rodzaj uwagi">
+        <button type="button" class="tag" data-tag="Tekst">Tekst</button>
+        <button type="button" class="tag" data-tag="Ilustracja">Ilustracja</button>
+        <button type="button" class="tag" data-tag="Za trudne">Za trudne</button>
+        <button type="button" class="tag" data-tag="Logika">Logika</button>
+        <button type="button" class="tag" data-tag="Super!">Super!</button>
+        <button type="button" class="tag" data-tag="Inne">Inne</button>
+      </div>
+      <textarea id="composerText" rows="4" maxlength="1500" placeholder="Co tu zmienić, uprościć albo podbić?"></textarea>
+      <div class="sheet-actions">
+        <button type="button" class="btn danger" id="deleteNoteBtn" hidden>Usuń</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn ghost" id="cancelComposer">Anuluj</button>
+        <button type="button" class="btn primary" id="saveNoteBtn">Zapisz uwagę</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel eksportu / wysyłki -->
+  <div id="exportBackdrop" class="backdrop" hidden>
+    <div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="exportTitle">
+      <div class="sheet-head">
+        <h2 id="exportTitle">Wyślij uwagi do Wojtka</h2>
+        <button class="icon-btn" id="closeExport" type="button" aria-label="Zamknij">✕</button>
+      </div>
+      <div class="export-scope">
+        <label><input type="radio" name="scope" value="current" checked> Tylko bieżąca pozycja</label>
+        <label><input type="radio" name="scope" value="all"> Wszystkie ocenione pozycje</label>
+      </div>
+      <textarea id="exportPreview" class="export-preview" readonly rows="10"></textarea>
+      <div class="export-status" id="exportStatus" role="status"></div>
+      <div class="sheet-actions wrap">
+        <button type="button" class="btn primary" id="copyReportBtn">Kopiuj raport</button>
+        <button type="button" class="btn ghost" id="downloadMdBtn">Pobierz .md</button>
+        <button type="button" class="btn ghost" id="mailtoBtn">Wyślij mailem</button>
+        <button type="button" class="btn ghost" id="downloadJsonBtn">Pobierz JSON</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn danger" id="clearCurrentBtn">Wyczyść uwagi tutaj</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
