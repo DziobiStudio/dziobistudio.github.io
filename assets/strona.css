@@ -369,3 +369,6 @@ h2{font-size:clamp(1.75rem,5vw,2.7rem)}
 .gratis-gora{padding-top:clamp(22px,3vw,36px)}
 .gratis-gora .gratis{margin-bottom:0}
 @media (max-width:620px){.gratis p{flex-basis:170px}.gratis .btn{flex:1 1 100%;text-align:center}}
+/* sklep od razu pod zabawą ([48.11]) */
+.kup-gra{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 24px;margin-top:18px;padding:14px 18px;border-radius:12px;background:#fdf5e4}.kup-gra p{margin:0;max-width:34em;line-height:1.4}.kup-gra b{display:block}
+@media (max-width:620px){.kup-gra .btn{flex:1 1 100%;text-align:center}}
