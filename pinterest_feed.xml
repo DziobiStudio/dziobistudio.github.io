@@ -5,7 +5,7 @@
     <link>https://dziobistudio.github.io/ksiazki/</link>
     <description>Practical workbooks, language guides, printable flashcards, and cozy children's picture books by DziobiStudio.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:59 +0000</lastBuildDate>
     <item>
       <title>Darmowe fiszki PDF do druku: 122 słowa niemieckiego z wymową i kolorami der/die/das</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-fiszki/</link>
@@ -167,6 +167,15 @@
       <description>Built for quiet evenings together with soft nighttime colors, kind characters and simple, clear sentences.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_07_bramble_lantern_v3.jpg" length="226443" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_07_bramble_lantern_v3.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Home repair log and contractor directory workbook for homeowners</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-home/</link>
+      <guid isPermaLink="false">dziobistudio-pin-04-home-maintenance-v3</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Keep appliance service history, warranty details and trusted contractors together, ready for the next repair or sale.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_04_home_maintenance_workbook_v3.jpg" length="154652" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_04_home_maintenance_workbook_v3.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
       <title>Free Kindle dinosaur look and find book for toddlers (Dec 25-29)</title>
@@ -385,6 +394,24 @@
       <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_wypowiedzenie-umowy-o-prace-wzor.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
     <item>
+      <title>Wypowiedzenie mieszkania po niemiecku: wzór PDF i tłumaczenie</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-rozmowa-wypowiedzenie-mieszkania-wzor/</link>
+      <guid isPermaLink="false">dziobistudio-rozmowa-wypowiedzenie-mieszkania-wzor</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Gotowe wypowiedzenie najmu w Niemczech do druku (PDF) z tłumaczeniem na polski, terminem i zdaniami o zdaniu mieszkania i kaucji.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_wypowiedzenie-mieszkania-wzor.jpg" length="188984" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_wypowiedzenie-mieszkania-wzor.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Wypowiedzenie umowy po niemiecku: wzór PDF (telefon, internet, siłownia)</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-rozmowa-wypowiedzenie-umowy-telefon-internet-wzor/</link>
+      <guid isPermaLink="false">dziobistudio-rozmowa-wypowiedzenie-umowy-telefon-internet-wzor</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Jeden wzór wypowiedzenia po niemiecku na telefon, internet, siłownię i abonamenty. PDF do druku, tłumaczenie na polski i trzy rzeczy do sprawdzenia.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/rozmowa_wypowiedzenie-umowy-telefon-internet-wzor.jpg" length="191856" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/rozmowa_wypowiedzenie-umowy-telefon-internet-wzor.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
       <title>Tosia the Cat Who Couldn&#x27;t Hide: gentle bedtime picture book for ages 3 to 5</title>
       <link>https://dziobistudio.github.io/ksiazki/pin-tosia-okladka-a/</link>
       <guid isPermaLink="false">dziobistudio-tosia_okladka_a</guid>
@@ -392,6 +419,15 @@
       <description>Tosia loses every game of hide-and-seek because of the white stripe on her forehead — until it gets dark. Flip through sample pages on our site.</description>
       <enclosure url="https://dziobistudio.github.io/pinterest/pin_tosia_okladka_a.jpg" length="511448" type="image/jpeg"/>
       <media:content url="https://dziobistudio.github.io/pinterest/pin_tosia_okladka_a.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Bedtime picture book for toddlers &amp; preschoolers: Tosia the Cat Who Couldn&#x27;t Hide</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-tosia-okladka-b/</link>
+      <guid isPermaLink="false">dziobistudio-tosia_okladka_b</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+      <description>A warm illustrated story for ages 3 to 5 about a curious tuxedo kitten who discovers why standing out matters. Preview the pages online.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/pin_tosia_okladka_b.jpg" length="493522" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/pin_tosia_okladka_b.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
     </item>
   </channel>
 </rss>
