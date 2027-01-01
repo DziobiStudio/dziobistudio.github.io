@@ -294,6 +294,10 @@ html, body {
   letter-spacing: 0.04em;
   color: var(--muted);
 }
+.sketch { margin: 0 auto 10px; width: 100%; max-width: 420px; }
+.sketch img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; border-radius: 10px; }
+.sketch figcaption { margin-top: 4px; font-size: 13px; color: #8b94a5; }
+
 .scene-id {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 11px;

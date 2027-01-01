@@ -160,6 +160,17 @@
         }
         col.appendChild(pLabel);
 
+        if (page.img) {
+          const fig = el("figure", "sketch");
+          const im = document.createElement("img");
+          im.src = page.img;
+          im.alt = `Szkic: ${page.title}`;
+          im.loading = "lazy";
+          fig.appendChild(im);
+          fig.appendChild(el("figcaption", null, page.imgNote));
+          col.appendChild(fig);
+        }
+
         if (!page.blocks.length && page.image) {
           const placeholder = el("button", "block kind-opis");
           placeholder.type = "button";

@@ -1,5 +1,5 @@
 window.TOSIA_DRAFTS = {
-  "generatedAt": "2026-12-29 23:24",
+  "generatedAt": "2027-01-01 23:05",
   "lang": "pl",
   "items": [
     {
@@ -379,9 +379,31 @@ window.TOSIA_DRAFTS = {
         "Format": "Darmowa bajka PDF"
       },
       "notes": [
-        "Wersja 3, 2026-12-27, Claude Code, po dwóch audytach GPT (`audyty/wyniki/`). Osobna seria historyjek (nie wyszukiwanka). Temat: złość. Czeka na Wojtka."
+        "Obrazki to tylko pierwsza wizualizacja: pokazują, kto gdzie jest i co robi. Gotowe ilustracje będą wyglądały inaczej."
       ],
       "spreads": [
+        {
+          "id": "tosia_gratis_zlosc:okladka",
+          "heading": "Okładka",
+          "pages": [
+            {
+              "page": 0,
+              "type": "okladka",
+              "title": "Okładka",
+              "image": "",
+              "blocks": [
+                {
+                  "id": "tosia_gratis_zlosc:okladka:b1",
+                  "kind": "tekst",
+                  "label": "Tekst",
+                  "text": "Okładka: „Kotka Tosia i wielka złość”"
+                }
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_0.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
+            }
+          ]
+        },
         {
           "id": "tosia_gratis_zlosc:p_01",
           "heading": "Strona 1",
@@ -410,7 +432,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "„Najwyższa na świecie”, powiedziała. „I tylko moja”."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_1.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -448,7 +472,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "BUM!"
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_2.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -480,7 +506,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "A potem aż po czubki uszu."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_3.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -512,7 +540,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "Iwi uciekła pod stół."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_4.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -538,7 +568,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "A spod stołu patrzyły dwa wielkie, mokre oczy."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_5.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -594,7 +626,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "Złość jeszcze trochę została, ale ogon był już gładki."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_6.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -632,7 +666,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "„Chodź”, powiedziała Tosia. „Zbudujemy ją jeszcze raz”."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_7.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -670,7 +706,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "Tym razem to był ogon Tosi."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_8.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
@@ -714,7 +752,9 @@ window.TOSIA_DRAFTS = {
                   "label": "Tekst",
                   "text": "I obie parsknęły śmiechem."
                 }
-              ]
+              ],
+              "img": "./img/tosia_gratis_zlosc_uklad_9.jpg",
+              "imgNote": "Pierwsza wizualizacja (szkic póz i kadru), nie gotowa ilustracja."
             }
           ]
         },
