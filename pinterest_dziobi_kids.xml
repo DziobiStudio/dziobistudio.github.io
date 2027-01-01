@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Dziobi Kids: Look and Find</title>
+    <link>https://dziobistudio.github.io/ksiazki/</link>
+    <description>Look-and-find puzzles from our picture books for ages 2 to 5.</description>
+    <language>en-us</language>
+    <item>
+      <title>Find the Spinosaurus: dinosaur search game for preschoolers</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-zagadka-dino/</link>
+      <guid isPermaLink="false">dziobikids-zagadka-02</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <description>Hint: look for the tall sail on its back. From Dinosaur Look and Find, a picture book for ages 2 to 5: 15 dinosaur scenes, 45 hidden treasures and one cat.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/kids_zagadka_02.jpg" length="290812" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/kids_zagadka_02.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Can you find the cat? Dinosaur look and find for toddlers</title>
+      <link>https://dziobistudio.github.io/ksiazki/pin-zagadka-dino/</link>
+      <guid isPermaLink="false">dziobikids-zagadka-01</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <description>Tosia the cat is hiding near the volcano. Point to her when you see her hat. From Dinosaur Look and Find, a picture book for ages 2 to 5: 15 dinosaur scenes, 45 hidden treasures and one cat.</description>
+      <enclosure url="https://dziobistudio.github.io/pinterest/kids_zagadka_01.jpg" length="316986" type="image/jpeg"/>
+      <media:content url="https://dziobistudio.github.io/pinterest/kids_zagadka_01.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>
